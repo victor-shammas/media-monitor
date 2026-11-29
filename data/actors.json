@@ -1,288 +1,297 @@
 {
-  "updated_at": "2026-11-29T08:01:12+00:00",
+  "updated_at": "2026-11-29T21:05:45+00:00",
   "lookback_hours": 48,
-  "model": "Gemini 3.5 Flash-Lite",
+  "model": "Gemini 3.6 Flash",
   "status": "ok",
   "actors": [
     {
       "id": "donald-trump",
       "name": "Donald Trump",
       "role": "President of the United States",
-      "blurb": "Donald Trump remains a dominant force across global right-wing media coverage, drawing headlines for executive actions, immigration and border policies, judicial challenges regarding birthright citizenship, and controversial technology and infrastructure announcements.",
+      "blurb": "Donald Trump remains a central figure driving global political coverage, with intense focus on his diplomatic proposals regarding the Russia-Ukraine war and foreign policy, friction over administrative decisions, and ongoing debates over the direction of the MAGA movement.",
       "prominence": 5,
       "signals": [
-        "judicial proceedings",
-        "immigration restrictions",
-        "technology policy",
-        "executive actions"
+        "foreign policy posturing",
+        "cabinet appointments",
+        "MAGA debate",
+        "legal and administrative challenges"
       ],
       "categories": [
-        "MAGA / Trump"
+        "us_politics",
+        "foreign_policy",
+        "maga"
       ],
-      "article_count": 21,
+      "article_count": 34,
       "refs": [
         {
-          "title": "The deal Abdul El-Sayed and Donald Trump could strike on health care",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/11/28/opinion/inside-the-game-changing-healthcare-deal-trump-could-strike-with-abdul-el-sayed/",
-          "date": "2026-11-28T23:30:00+00:00",
+          "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+          "date": "2026-11-29T17:09:20+00:00",
           "category": "usa"
         },
         {
-          "title": "US rights group sues Trump administration for targeting critics of immigration agency",
-          "source": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/en/americas/us-rights-group-sues-trump-administration-for-targeting-critics-of-immigration-agency/4141721",
-          "date": "2026-11-28T21:42:12+00:00",
+          "title": "Hassett on President Trump's involvement in Nvidia: 'If he thinks somebody's a good leader, I'm sure he's going to say it.'",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/11/29/politics/video/hassett-trump-sotu",
+          "date": "2026-11-29T16:26:38+00:00",
           "category": "usa"
         },
         {
-          "title": "Second Federal Judge Blocks Trump's Revised Birthright Citizenship Orders",
-          "source": "Latin Times",
-          "url": "https://www.latintimes.com/judge-blocks-trump-birthright-citizenship-orders-601898",
-          "date": "2026-11-28T21:02:08+00:00",
+          "title": "President Donald Trump calls for end of Russia-Ukraine war as conflict continues",
+          "source": "WHIO TV",
+          "url": "https://www.whio.com/news/president-donald-trump-calls-end-russia-ukraine-war-conflict-continues/b842b0c9-259d-42ac-8f5b-b979ae3c54c9/",
+          "date": "2026-11-29T14:56:30+00:00",
           "category": "usa"
         },
         {
-          "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
-          "source": "Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term",
-          "date": "2026-11-28T20:38:25+00:00",
+          "title": "Donald Trump, Foreign-Policy Intellectual",
+          "source": "The Atlantic",
+          "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/",
+          "date": "2026-11-29T12:00:00+00:00",
           "category": "usa"
         },
         {
-          "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/11/28/business/trump-to-break-ground-on-massive-arizona-chip-plant-expansion-projected-to-generate-21000-jobs/",
-          "date": "2026-11-28T19:57:00+00:00",
+          "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for",
+          "date": "2026-11-29T03:12:37+00:00",
           "category": "usa"
         }
       ],
       "first_seen": "2026-11-15T07:16:19+00:00",
-      "last_seen": "2026-11-29T08:01:12+00:00"
+      "last_seen": "2026-11-29T21:05:45+00:00"
+    },
+    {
+      "id": "jair-bolsonaro",
+      "name": "Jair Bolsonaro",
+      "role": "Former President of Brazil",
+      "blurb": "Jair Bolsonaro is generating major coverage following his hospitalization and ongoing negotiations surrounding a potential amnesty for supporters involved in the January 8 riots. PL leader Valdemar Costa Neto is seeking talks with President Lula on Bolsonaro's behalf, while Supreme Court rulings regarding sentence reductions draw national attention.",
+      "prominence": 4,
+      "signals": [
+        "amnesty negotiations",
+        "hospitalization",
+        "judicial proceedings",
+        "party leadership"
+      ],
+      "categories": [
+        "brazilian_politics",
+        "bolsonarismo"
+      ],
+      "article_count": 31,
+      "refs": [
+        {
+          "title": "Internado, Bolsonaro comemora 19 anos de casamento com Michelle e assina bilhete como ‘Johnny Bravo’",
+          "source": "Hoje em Dia",
+          "url": "https://www.hojeemdia.com.br/politica/internado-bolsonaro-comemora-19-anos-de-casamento-com-michelle-e-assina-bilhete-como-johnny-bravo-1.1142651",
+          "date": "2026-11-29T17:00:00+00:00",
+          "category": "brazil"
+        },
+        {
+          "title": "STF julga lei que pode reduzir penas de Bolsonaro e outros 454 condenados",
+          "source": "BNC Amazonas",
+          "url": "https://bncamazonas.com.br/poder/stf-julga-lei-que-pode-reduzir-penas-de-bolsonaro-e-outros-454-condenados/",
+          "date": "2026-11-29T16:14:55+00:00",
+          "category": "brazil"
+        },
+        {
+          "title": "Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL",
+          "source": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/11/nao-aceitamos-anistia-a-quem-planejou-golpe-diz-presidente-do-pt-antes-de-reuniao-de-lula-com-pl.shtml",
+          "date": "2026-11-29T15:47:00+00:00",
+          "category": "brazil"
+        },
+        {
+          "title": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+          "source": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+          "date": "2026-11-29T03:00:00+00:00",
+          "category": "brazil"
+        },
+        {
+          "title": "Em áudio vazado, Valdemar diz que se reunirá com Lula para negociar indulto a Bolsonaro; ouça",
+          "source": "R7",
+          "url": "https://noticias.r7.com/brasilia/em-audio-vazado-valdemar-diz-que-se-reunira-com-lula-para-negociar-indulto-a-bolsonaro-ouca-29112026/",
+          "date": "2026-11-29T00:41:00+00:00",
+          "category": "brazil"
+        }
+      ],
+      "first_seen": "2026-11-29T21:05:45+00:00",
+      "last_seen": "2026-11-29T21:05:45+00:00"
     },
     {
       "id": "marine-le-pen",
       "name": "Marine Le Pen",
       "role": "Leader of the National Rally (RN) in France",
-      "blurb": "Marine Le Pen is actively shaping the 2027 presidential discourse by launching youth conventions, warning her base against victimisation, and facing ongoing political fallout surrounding judicial leak investigations targeting her inner circle.",
+      "blurb": "Marine Le Pen is actively campaigning for the 2027 French presidential election, engaging rural voters and addressing RN youth rallies where she urged supporters to reject victimhood. Her momentum is accompanied by renewed public debate over legacy party scandals and clashes between youth supporters and anti-fascist groups.",
       "prominence": 4,
       "signals": [
         "election campaign",
-        "youth outreach",
-        "judicial inquiry",
-        "political strategy"
+        "scandal fallout",
+        "rural outreach",
+        "youth movement"
       ],
       "categories": [
-        "Rassemblement National"
+        "french_politics",
+        "far_right",
+        "elections"
       ],
-      "article_count": 20,
+      "article_count": 25,
       "refs": [
         {
-          "title": "Présidentielle 2027 : \"Jordan Bardella reste un atout précieux pour Marine Le Pen\"",
-          "source": "Yahoo Actualités",
-          "url": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-jordan-bardella-reste-225130306.html",
-          "date": "2026-11-28T22:51:30+00:00",
+          "title": "Présidentielle 2027 : dans la Vienne, Marine Le Pen à la rencontre de la France rurale, au milieu de ses soutiens",
+          "source": "lanouvellerepublique.fr",
+          "url": "https://www.lanouvellerepublique.fr/poitiers/presidentielle-2027-dans-la-vienne-marine-le-pen-a-la-rencontre-de-la-france-rurale-au-milieu-de-ses-soutiens-1795974443",
+          "date": "2026-11-29T17:47:12+00:00",
           "category": "france"
         },
         {
-          "title": "«Recordman de la pauvreté», «grande arnaque» : Bruno le Maire et Marine Le Pen échangent des noms d'oiseaux par média interposé",
-          "source": "Yahoo Finance France",
-          "url": "https://fr.finance.yahoo.com/actualites/recordman-pauvret%C3%A9-grande-arnaque-bruno-224952639.html",
-          "date": "2026-11-28T22:49:52+00:00",
+          "title": "« La situation des agriculteurs ne vous intéresse pas ? » : Marine Le Pen au contact d’une France rurale acquise à sa cause",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/la-situation-des-agriculteurs-ne-vous-interesse-pas-marine-le-pen-au-contact-d-une-france-rurale-acquise-a-sa-cause-20261129",
+          "date": "2026-11-29T17:08:01+00:00",
           "category": "france"
         },
         {
-          "title": "Manifestation contre le banquet du Canon français: les réactions de Jordan Bardella, Marine Le Pen, Bruno Retailleau et Éric Zemmour",
-          "source": "BFM",
-          "url": "https://www.bfmtv.com/politique/video-manifestation-contre-le-banquet-du-canon-francais-les-reactions-de-jordan-bardella-marine-le-pen-bruno-retailleau-et-eric-zemmour_VN-202611280459.html",
-          "date": "2026-11-28T22:21:53+00:00",
-          "category": "france"
-        },
-        {
-          "title": "Quelques dizaines de manifestants se sont regroupés autour du Chalet du Lac avant le discours à la jeunesse de Marine Le Pen",
-          "source": "BFM",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quelques-dizaines-de-manifestants-se-sont-regroupes-autour-du-chalet-du-lac-avant-le-discours-a-la-jeunesse-de-marine-le-pen_VN-202611280444.html",
-          "date": "2026-11-28T21:42:09+00:00",
-          "category": "france"
-        },
-        {
-          "title": "« Je ne veux pas vous entendre vous plaindre » : Marine Le Pen met en garde la jeunesse RN contre la « victimisation »",
+          "title": "« On ne lâche pas assez les chevaux » : Marine Le Pen, une campagne présidentielle sans prise de risque",
           "source": "Le Parisien",
-          "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-met-en-garde-la-jeunesse-rn-contre-la-victimisation-28-11-2026-I6RWYWGR3VFEZEJTY3VFBWJCPI.php",
-          "date": "2026-11-28T20:26:09+00:00",
+          "url": "https://www.leparisien.fr/elections/presidentielle/on-ne-lache-pas-assez-les-chevaux-marine-le-pen-une-campagne-presidentielle-sans-prise-de-risque-29-11-2026-KTFXBQHC7VFSTKZ5XTVQ4RW44Y.php",
+          "date": "2026-11-29T15:10:38+00:00",
+          "category": "france"
+        },
+        {
+          "title": "Présidentielle 2027 : Marine Le Pen demande aux jeunes RN de ne «jamais» se poser en «victimes»",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-demande-aux-jeunes-rn-de-ne-jamais-se-poser-en-victimes-20261129",
+          "date": "2026-11-29T07:48:56+00:00",
+          "category": "france"
+        },
+        {
+          "title": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
+          "source": "Le Monde.fr",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html",
+          "date": "2026-11-29T04:30:09+00:00",
           "category": "france"
         }
       ],
       "first_seen": "2026-11-27T21:42:00+00:00",
-      "last_seen": "2026-11-29T08:01:12+00:00"
+      "last_seen": "2026-11-29T21:05:45+00:00"
     },
     {
       "id": "javier-milei",
       "name": "Javier Milei",
       "role": "President of Argentina",
-      "blurb": "Javier Milei is driving international headlines by publicly dismissing an invitation to Lula da Silva's presidential inauguration, escalating diplomatic tensions, and calling for extraordinary legislative sessions in Congress to push through financial and judicial reforms.",
+      "blurb": "Javier Milei is navigating major foreign policy disputes after rejecting an international tribunal ruling on the Falkland/Malvinas Islands while pushing sovereignty legislation in Congress. He continues to exchange sharp criticism with regional and international leaders, including Brazil's Lula da Silva and Spain's Pedro Sánchez.",
       "prominence": 4,
       "signals": [
         "international posturing",
-        "diplomatic friction",
-        "legislative push",
+        "sovereignty legislation",
+        "diplomatic rift",
         "economic policy"
       ],
       "categories": [
-        "La Libertad Avanza"
+        "argentina_politics",
+        "foreign_policy",
+        "libertarianism"
       ],
-      "article_count": 26,
+      "article_count": 24,
       "refs": [
+        {
+          "title": "Milei dijo que no felicitará a Pedro Sánchez si es reelecto en España y habló del vínculo bilateral",
+          "source": "Diario Río Negro",
+          "url": "https://www.rionegro.com.ar/politica/javier-milei-dijo-que-no-felicitaria-a-pedro-sanchez-si-gana-en-espana-4818411/",
+          "date": "2026-11-29T14:43:21+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "He officially plundered Argentina! President Milei smuggled hundreds of gold bars to London.",
+          "source": "Haberler.com",
+          "url": "https://en.haberler.com/he-officially-plundered-argentina-president-milei-2347139/",
+          "date": "2026-11-29T10:24:26+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "Javier Milei cerró una mala semana con una victoria política local y una aplastante derrota internacional",
+          "source": "C5N",
+          "url": "https://www.c5n.com/politica/javier-milei-cerro-una-mala-semana-una-victoria-politica-local-y-una-aplastante-derrota-internacional-n255576",
+          "date": "2026-11-29T03:04:00+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "Javier Milei rechazó el fallo del Tribunal del Mar por Malvinas y le hizo un pedido a Diputados",
+          "source": "El Tribuno",
+          "url": "https://www.eltribuno.com/nacionales/2026-11-28-23-14-0-javier-milei-rechazo-el-fallo-del-tribunal-del-mar-por-malvinas-y-le-hizo-un-pedido-a-diputados",
+          "date": "2026-11-29T02:14:00+00:00",
+          "category": "argentina"
+        },
         {
           "title": "Milei le respondió a Lula Da Silva tras quedar afuera de su asunción: \"No tengo ningún interés en que me invite\"",
           "source": "Crónica",
           "url": "https://www.cronica.com.ar/politica/milei-le-respondio-a-lula-da-silva-tras-quedar-afuera-de-su-asuncion-no-tengo-ningun-interes-en-que-me-invite/",
           "date": "2026-11-29T00:15:00+00:00",
           "category": "argentina"
-        },
-        {
-          "title": "Javier Milei descartó viajar a Brasil para la asunción de Lula y volvió a marcar distancia del gobierno de Sánchez",
-          "source": "TN",
-          "url": "https://tn.com.ar/politica/2026/11/28/javier-milei-descarto-viajar-a-brasil-para-la-asuncion-de-lula-y-volvio-a-marcar-distancia-del-gobierno-de-sanchez/",
-          "date": "2026-11-29T00:06:00+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "Fuerte cruce opositor contra Javier Milei tras su decisión por el fallo de Malvinas",
-          "source": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/fuerte-cruce-opositor-javier-milei-decision-fallo-malvinas-20261128204022",
-          "date": "2026-11-28T23:48:25+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "Javier Milei no irá a la asunción de Lula y criticó al mandatario brasileño: No me invitó y no tengo interés",
-          "source": "Los Andes",
-          "url": "https://www.losandes.com.ar/politica/javier-milei-no-ira-la-asuncion-lula-y-critico-al-mandatario-brasileno-no-me-invito-y-no-tengo-interes-n6015959",
-          "date": "2026-11-28T23:44:00+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "Javier Milei apuró al Congreso para que sancione una ley clave, luego del revés por Malvinas",
-          "source": "Diario NDI",
-          "url": "https://diariondi.com/javier-milei-apuro-al-congreso-para-que-sancione-una-ley-clave-luego-del-reves-por-malvinas/",
-          "date": "2026-11-28T22:36:24+00:00",
-          "category": "argentina"
         }
       ],
       "first_seen": "2026-11-12T07:47:36+00:00",
-      "last_seen": "2026-11-29T08:01:12+00:00"
+      "last_seen": "2026-11-29T21:05:45+00:00"
     },
     {
       "id": "giorgia-meloni",
       "name": "Giorgia Meloni",
       "role": "Prime Minister of Italy",
-      "blurb": "Giorgia Meloni is navigating domestic tensions over judicial pay raises and constitutional reforms while fiercely defending Italy's national interests in foreign policy, notably clashing with Volodymyr Zelenskyy over military operations near Libya.",
+      "blurb": "Giorgia Meloni made international headlines after confronting Ukrainian President Zelenskyy over unannounced military operations in Libyan waters that impacted Italian interests. Domestically, she is leading high-stakes EU budget negotiations with Germany's Friedrich Merz and defending her ministers from opposition attacks.",
       "prominence": 4,
       "signals": [
-        "international posturing",
-        "budgetary disputes",
-        "constitutional debate",
-        "cabinet tensions"
+        "diplomatic confrontation",
+        "eu budget talks",
+        "coalition management",
+        "defense policy"
       ],
       "categories": [
-        "Fratelli d'Italia / Lega"
+        "italian_politics",
+        "eu_politics",
+        "foreign_policy"
       ],
-      "article_count": 20,
+      "article_count": 18,
       "refs": [
         {
-          "title": "Stipendi magistrati, mano tesa di Nordio alle toghe: ma no di Meloni agli aumenti. E Tajani: basta con i conflitti",
-          "source": "Il Messaggero",
-          "url": "https://www.ilmessaggero.it/politica/stipendi_magistrati_no_aumenti_meloni-9919325.html",
-          "date": "2026-11-29T00:21:57+00:00",
+          "title": "Meloni riceve Merz a Palazzo Chigi: cosa si giocano Italia e Germania sul bilancio UE",
+          "source": "DiariodelWeb.it",
+          "url": "https://diariodelweb.it/politica/governo/meloni-merz-palazzo-chigi-bilancio-ue/",
+          "date": "2026-11-29T17:12:32+00:00",
           "category": "italy"
         },
         {
-          "title": "Meloni’s greatest fear: the Constitutional Court may prevent the primaries",
-          "source": "la Repubblica",
-          "url": "https://www.repubblica.it/en/politics/2026/11/29/news/meloni_s_greatest_fear_the_constitutional_court_may_prevent_the_primaries-425757890/",
-          "date": "2026-11-29T00:00:00+00:00",
+          "title": "Italy's Meloni tells Zelenskiy she is \"really fed up\" after Ukraine's Libya strike",
+          "source": "IntelliNews",
+          "url": "https://www.intellinews.com/italy-s-meloni-tells-zelenskiy-she-is-really-fed-up-after-ukraine-s-libya-strike-489267/",
+          "date": "2026-11-29T14:19:56+00:00",
           "category": "italy"
         },
         {
-          "title": "Cori choc anti-Roccella al corteo. Meloni: vergogna",
-          "source": "La Stampa",
-          "url": "https://www.lastampa.it/politica/2026/11/29/news/roccella_corteo_cori_choc_meloni_vergogna-15813008/",
-          "date": "2026-11-28T23:40:43+00:00",
+          "title": "Meloni’s anticipation ahead of the Spanish election and the second ‘new centre-right’ in the EU",
+          "source": "Il Sole 24 ORE",
+          "url": "https://en.ilsole24ore.com/art/anticipation-over-the-spanish-election-and-the-second-new-centre-right-party-in-the-eu-AJ9K1KWC",
+          "date": "2026-11-29T10:00:25+00:00",
           "category": "italy"
         },
         {
-          "title": "Meloni irritata con Nordio: tensione sui soldi alle toghe",
-          "source": "Il Fatto Quotidiano",
-          "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/11/29/meloni-irritata-con-nordio-tensione-sui-soldi-alle-toghe/8587078/",
-          "date": "2026-11-28T23:01:00+00:00",
+          "title": "Zelenskyy apologizes to Meloni for not warning Italy of strikes on Russian ships off Libya",
+          "source": "The New Voice of Ukraine",
+          "url": "https://english.nv.ua/nation/zelenskyy-apologizes-to-meloni-over-libya-attack-notice-media-report-50663483.html",
+          "date": "2026-11-29T09:17:00+00:00",
           "category": "italy"
         },
         {
-          "title": "Italian Prime Minister Meloni was furious during conversation with Zelenskyy about Ukraine's attack near Libya - media",
-          "source": "ukranews",
-          "url": "https://ukranews.com/en/news/1190715-italian-prime-minister-meloni-was-furious-during-a-conversation-with-zelenskyy-about-ukraines",
-          "date": "2026-11-28T20:30:01+00:00",
+          "title": "Offese alla ministra Roccella, Meloni: gesto inumano",
+          "source": "Il Sole 24 ORE",
+          "url": "https://www.ilsole24ore.com/art/offese-ministra-roccella-meloni-gesto-inumano-AJJboHWC",
+          "date": "2026-11-29T08:15:00+00:00",
           "category": "italy"
         }
       ],
       "first_seen": "2026-11-26T08:57:38+00:00",
-      "last_seen": "2026-11-29T08:01:12+00:00"
-    },
-    {
-      "id": "peter-magyar",
-      "name": "Péter Magyar",
-      "role": "Leader of the Tisza Party",
-      "blurb": "Péter Magyar continues to dominate Hungarian opposition politics, recently announcing the return of charity programs, clashing with Fidesz over public policy and infrastructure accountability, and positioning his party ahead of upcoming electoral contests.",
-      "prominence": 4,
-      "signals": [
-        "charity campaign",
-        "political opposition",
-        "policy critique",
-        "party strategy"
-      ],
-      "categories": [
-        "Fidesz / Tisza"
-      ],
-      "article_count": 14,
-      "refs": [
-        {
-          "title": "Puzsér Róbert: Magyar Péter partner lett Rogán játékában",
-          "source": "Hírstart",
-          "url": "https://www.hirstart.hu/hk/20261128_puzser_robert_elarulta_miert_allt_magyar_peter_roganek_melle",
-          "date": "2026-11-28T22:00:34+00:00",
-          "category": "hungary"
-        },
-        {
-          "title": "A karácsony közeledtével fontos bejelentést tett Magyar Péter",
-          "source": "Economx.hu",
-          "url": "https://www.economx.hu/belfold/2026/11/28/magyar-peter-mennybol-az-angyal-karacsony-advent-adomany/",
-          "date": "2026-11-28T16:18:28+00:00",
-          "category": "hungary"
-        },
-        {
-          "title": "Magyar Péter: ismét lesz \"Mennyből az angyal\" jótékonysági program",
-          "source": "hiros.hu",
-          "url": "https://hiros.hu/magyar-peter-ismet-lesz-mennybol-az-angyal-jotekonysagi-program/",
-          "date": "2026-11-28T12:49:58+00:00",
-          "category": "hungary"
-        },
-        {
-          "title": "Magyar Péter bejelentést tett a jótékonyságról, politikai felhangja is van",
-          "source": "Infostart",
-          "url": "https://infostart.hu/belfold/2026/11/28/magyar-peter-bejelentest-tett-a-jotekonysagrol-politikai-felhangja-is-van",
-          "date": "2026-11-28T11:18:00+00:00",
-          "category": "hungary"
-        },
-        {
-          "title": "Magyar Péter a brüsszeli csúcsról: Ennek semmi értelme nem volt",
-          "source": "ATV",
-          "url": "https://www.atv.hu/videok/magyar-peter-a-brusszeli-csucsrol-ennek-semmi-ertelme-nem-volt/",
-          "date": "2026-11-28T08:51:21+00:00",
-          "category": "hungary"
-        }
-      ],
-      "first_seen": "2026-11-24T22:49:24+00:00",
-      "last_seen": "2026-11-29T08:01:12+00:00"
+      "last_seen": "2026-11-29T21:05:45+00:00"
     }
   ]
 }
