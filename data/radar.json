@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:29:11+00:00",
+  "updated_at": "2026-12-20T05:46:26+00:00",
   "lookback_hours": 48,
   "model": "Gemini 3.6 Flash",
   "status": "ok",
@@ -7,132 +7,139 @@
     {
       "id": "judicial-crackdowns-and-surveillance-targeting-the-right",
       "title": "Judicial Crackdowns and Surveillance Targeting the Right",
-      "blurb": "Right-wing parties and leadership figures across Europe and the Americas face intensifying legal scrutiny, party ban proceedings, headquarters searches, and state surveillance allegations. Party leaders routinely frame these judicial actions and investigations as political maneuvers designed to hinder their electoral growth.",
+      "blurb": "Right-wing leaders and parties across multiple nations are facing heightened legal scrutiny, ban proceedings, and ongoing judicial oversight. In Germany, federal and state bodies are evaluating formal prohibition proceedings against the AfD, while in Brazil, Spain, Poland, and Argentina, right-wing figures face ongoing court interventions, financial audits, and prosecutorial investigations.",
       "convergence": 5,
       "countries": [
         {
-          "name": "🇪🇸 Vox",
-          "note": "Police and EU prosecutors enter Vox national headquarters in Madrid over investigations into European Parliament funds."
-        },
-        {
           "name": "🇩🇪 Alternative für Deutschland",
-          "note": "Bundesrat advances working groups to evaluate an AfD party ban while party leadership accuses security services of wiretapping."
+          "note": "Federal states and the Bundesrat are evaluating formal proceedings to examine banning the AfD as an extremist organization."
         },
         {
           "name": "🇧🇷 Bolsonarismo / Partido Liberal",
-          "note": "Supreme Court rulings and archived inquiries continue to shape the legal landscape for Jair Bolsonaro and his inner circle."
+          "note": "Supreme Court Minister Alexandre de Moraes is reviewing and reducing sentences for January 8 rioters under strict dosimetry rules while maintaining oversight over Jair Bolsonaro's house arrest."
+        },
+        {
+          "name": "🇵🇱 Prawo i Sprawiedliwość",
+          "note": "President Karol Nawrocki is pushing back against prosecutor inquiries and investigative reports examining his wife's foundation and alleged pardon schemes."
+        },
+        {
+          "name": "🇪🇸 Vox",
+          "note": "The European Prosecutor's Office is investigating Vox MEP Jorge Buxadé and party advisors over the alleged misuse of EU funds."
         },
         {
           "name": "🇦🇷 La Libertad Avanza",
-          "note": "Judiciary shifts corruption inquiries against key administration figures from illicit enrichment to specialized economic tax evasion."
-        },
-        {
-          "name": "🇫🇷 Rassemblement National",
-          "note": "Marine Le Pen faces ongoing court appeals and potential eligibility rulings ahead of the 2027 presidential election."
+          "note": "Federal courts closed an illicit enrichment investigation into Presidential Spokesperson Manuel Adorni while referring potential tax evasion aspects to economic judges."
         }
       ],
       "signals": [
-        "judicial prosecution",
-        "party ban proceedings",
-        "state surveillance allegations",
-        "legal scrutiny"
+        "ban proceedings",
+        "judicial review of sentences",
+        "prosecutorial investigations",
+        "legal scrutiny of parties"
       ],
-      "article_count": 52,
+      "article_count": 28,
       "refs": [
         {
-          "title": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
+          "title": "AfD-Verbotsverfahren - Özdemir appelliert an Bund und Länder",
           "source": "Deutschlandfunk",
-          "url": "https://www.deutschlandfunk.de/siegmund-will-an-arbeitsgruppe-zur-pruefung-eines-afd-parteiverbots-teilnehmen-100.html",
-          "date": "2026-12-19T12:08:10+00:00",
+          "url": "https://www.deutschlandfunk.de/oezdemir-appelliert-an-bund-und-laender-102.html",
+          "date": "2026-12-19T23:52:28+00:00",
           "category": "germany"
         },
         {
-          "title": "Antonio Casado.- La 'pillada' de Vox",
-          "source": "Diario de Burgos",
-          "url": "https://www.diariodeburgos.es/opinion/zb2339fd7-c0e5-4c3b-9f727fcb88e3a27d/202612/antonio-casado-la-pillada-de-vox",
-          "date": "2026-12-19T10:26:37+00:00",
-          "category": "spain"
-        },
-        {
-          "title": "La Justicia cambió de fuero la causa contra Manuel Adorni y descartó investigar enriquecimiento ilícito",
-          "source": "Medios Provincia",
-          "url": "https://www.tiempopopular.com.ar/2026/12/18/la-justicia-cambio-de-fuero-la-causa-contra-manuel-adorni-y-descarto-investigar-enriquecimiento-ilicito/",
-          "date": "2026-12-19T00:42:38+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "Supremo arquiva terceiro inquérito contra Bolsonaro em um mês",
-          "source": "Jornal O Sul",
-          "url": "https://www.osul.com.br/supremo-arquiva-terceiro-inquerito-contra-bolsonaro-em-um-mes/",
-          "date": "2026-12-18T23:49:14+00:00",
+          "title": "Moraes aplica Lei da Dosimetria para mais 40 condenados por atos golpistas",
+          "source": "GZH",
+          "url": "https://gauchazh.clicrbs.com.br/politica/noticia/2026/12/moraes-aplica-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas-cmxuo18ec020n017fafst7q6j.html",
+          "date": "2026-12-19T23:03:13+00:00",
           "category": "brazil"
         },
         {
-          "title": "Les avocats de Marine Le Pen demandent à la Cour de cassation de se prononcer sur son inéligibilité",
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/les-avocats-de-marine-le-pen-demandent-a-la-cour-de-cassation-de-se-prononcer-sur-son-ineligibilite-20261218",
-          "date": "2026-12-18T17:10:46+00:00",
-          "category": "france"
+          "title": "Pérez Medina, sobre la investigación a un diputado de Vox: \"Se habrían pagado con fondos europeos a personas que trabajaban en España\"",
+          "source": "LaSexta",
+          "url": "https://www.lasexta.com/programas/sexta-noche/perez-medina-investigacion-diputado-vox-habrian-pagado-fondos-europeos-personas-que-trabajaban-espana_202612196b26f058e379b114e4e0d3c6.html",
+          "date": "2026-12-19T21:00:08+00:00",
+          "category": "spain"
         },
         {
-          "title": "AfD-Chefin Weidel beklagt angebliche Überwachung „Der Verfassungsschutz hört meine gesamten privaten Korrespondenzen ab“",
-          "source": "Tagesspiegel",
-          "url": "https://www.tagesspiegel.de/politik/dpa-der-verfassungsschutz-hort-meine-gesamten-privaten-korrespondenzen-ab-16424266.html",
-          "date": "2026-12-17T21:18:43+00:00",
-          "category": "germany"
+          "title": "Adorni: la causa por su situación patrimonial pasa al fuero Penal Económico",
+          "source": "LA17",
+          "url": "https://lu17.com/contenido/162413/adorni-la-causa-por-su-situacion-patrimonial-pasa-al-fuero-penal-economico",
+          "date": "2026-12-19T19:00:00+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "Nawrocki rozniósł redakcję za aferę o fundację żony. \"Niegodne pracy dziennikarskiej\"",
+          "source": "naTemat.pl",
+          "url": "https://natemat.pl/679903,nawrocki-rozniosl-redakcje-za-afere-o-fundacje-zony-niegodne-pracy-dziennikarskiej",
+          "date": "2026-12-19T13:46:01+00:00",
+          "category": "poland"
         }
       ],
       "first_seen": "2026-12-09T12:04:27+00:00",
-      "last_seen": "2026-12-19T17:29:11+00:00"
+      "last_seen": "2026-12-20T05:46:26+00:00"
     },
     {
       "id": "national-priority-rhetoric-and-hardline-migration-demands",
       "title": "National Priority Rhetoric and Hardline Migration Demands",
-      "blurb": "Right-wing parties across North America, Europe, and Scandinavia are pushing stringent anti-immigration measures, mass deportation plans, and national preference policies. Movements leverage border security concerns to pressure governing coalitions and demand immediate rollbacks of refugee intake.",
+      "blurb": "Right-wing parties in both Europe and the Americas are ramping up demands for restrictive migration controls and policies favoring native citizens in housing and public benefits. Proposals range from executive deportation campaigns in the US to legislative battles in Sweden, Spain, Norway, and Italy over asylum restrictions, remigration, and human trafficking.",
       "convergence": 5,
       "countries": [
         {
           "name": "🇺🇸 MAGA / Trump",
-          "note": "Trump administration initiates deportation proceedings targeting thousands of East African refugees."
-        },
-        {
-          "name": "🇳🇴 Fremskrittspartiet",
-          "note": "Frp demands severe cuts to refugee resettlement across Norwegian municipalities and attacks government integration policies."
+          "note": "The Trump administration launched orders to deport over 4,400 Somali refugees deemed foreign policy concerns."
         },
         {
           "name": "🇸🇪 Sverigedemokraterna",
-          "note": "Jimmie Åkesson presses coalition partners to prevent any softening of national asylum and border restrictions."
-        },
-        {
-          "name": "🇮🇹 Fratelli d'Italia / Lega",
-          "note": "Meloni government reinforces calls to eliminate sea trafficking networks and promote offshore migration hubs."
+          "note": "Sweden Democrats leaders are demanding assurances from coalition partners to ensure strict migration policies remain uncompromised."
         },
         {
           "name": "🇪🇸 Vox",
-          "note": "Vox demands national priority for public service access and supports revoking citizenship for illegal migrants who commit crimes."
+          "note": "Vox is pushing 'national priority' housing policies and remigration concepts despite legal challenges under Spanish and EU law."
+        },
+        {
+          "name": "🇳🇴 Fremskrittspartiet",
+          "note": "Progress Party officials are demanding severe cuts to local refugee settlement allocations while linking migration to public safety concerns."
+        },
+        {
+          "name": "🇮🇹 Fratelli d'Italia / Lega",
+          "note": "Prime Minister Giorgia Meloni reiterated demands to dismantle human trafficking networks following fatal maritime shipwrecks."
         }
       ],
       "signals": [
-        "deportation crackdowns",
-        "national priority demands",
-        "border enforcement rhetoric",
-        "asylum restrictions"
+        "deportation orders",
+        "national priority framing",
+        "asylum policy disputes",
+        "anti-trafficking rhetoric"
       ],
-      "article_count": 31,
+      "article_count": 26,
       "refs": [
         {
-          "title": "Trump administration moves to deport over 4,400 refugees from East African nation despite their legal entry into US",
-          "source": "Business Insider Africa",
-          "url": "https://africa.businessinsider.com/local/markets/trump-administration-moves-to-deport-over-4400-refugees-from-east-african-nation/qhn9cm1",
-          "date": "2026-12-19T10:52:51+00:00",
+          "title": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+          "source": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+          "date": "2026-12-20T00:08:35+00:00",
+          "category": "spain"
+        },
+        {
+          "title": "The Trump administration has launched a campaign of ethnic cleansing of Somali refugees",
+          "source": "Law Dork | Chris Geidner",
+          "url": "https://www.lawdork.com/p/trump-somali-ethnic-cleansing-campaign",
+          "date": "2026-12-19T22:25:17+00:00",
           "category": "usa"
         },
         {
-          "title": "Åkesson kräver besked av M: ”Tillbaka till öppna era hjärtan?”",
-          "source": "Bulletin",
-          "url": "https://bulletin.nu/akesson-kraver-besked-av-m-tillbaka-till-oppna-era-hjartan",
-          "date": "2026-12-19T10:51:15+00:00",
+          "title": "Åkesson kräver svar om migrationspolitiken",
+          "source": "DI",
+          "url": "https://www.di.se/nyheter/akesson-kraver-svar-om-migrationspolitiken/",
+          "date": "2026-12-19T12:37:48+00:00",
           "category": "sweden"
+        },
+        {
+          "title": "Jeron Joseph om flyktningkuttet i Bergen: – Høyre kan ikke gjemme seg bak Frp",
+          "source": "Utrop",
+          "url": "https://www.utrop.no/nyheter/nytt/398142/",
+          "date": "2026-12-19T08:41:32+00:00",
+          "category": "norway"
         },
         {
           "title": "Lampedusa, morti 16 migranti. Meloni: \"Fermare i trafficanti di esseri umani\"",
@@ -140,73 +147,73 @@
           "url": "https://www.lapresse.it/politica/2026/12/19/lampedusa-morti-16-migranti-meloni-fermare-i-trafficanti-di-esseri-umani/",
           "date": "2026-12-19T06:00:00+00:00",
           "category": "italy"
-        },
-        {
-          "title": "Vox aplaude la propuesta del PP para quitarle la nacionalidad a los ilegales que delincan",
-          "source": "La Razón",
-          "url": "https://www.larazon.es/espana/vox-aplaude-propuesta-quitarle-nacionalidad-ilegales-que-delincan_202612196b25ec2ae379b114e4e06bdc.html",
-          "date": "2026-12-19T02:30:02+00:00",
-          "category": "spain"
-        },
-        {
-          "title": "Politikk, Integrering | FrP ville stenge dørene helt: – Vi er ikke hjerteløse",
-          "source": "Karmøynytt",
-          "url": "https://www.karmoynytt.no/frp-ville-stenge-dorene-helt-vi-er-ikke-hjertelose/s/80-161-14071",
-          "date": "2026-12-17T23:06:00+00:00",
-          "category": "norway"
         }
       ],
       "first_seen": "2026-10-28T06:23:48+00:00",
-      "last_seen": "2026-12-19T17:29:11+00:00"
+      "last_seen": "2026-12-20T05:46:26+00:00"
     },
     {
       "id": "far-right-momentum-and-electoral-contestation-ahead-of-major-votes",
       "title": "Far-Right Momentum and Electoral Contestation Ahead of Major Votes",
-      "blurb": "Right-wing populist parties are leveraging polling gains, coalition bargaining power, and large-scale grassroots events to solidify their positions ahead of upcoming municipal and national elections. Center-right parties increasingly open direct negotiations to partner with populist factions.",
+      "blurb": "Right-wing movements across several democracies are organizing aggressive campaign strategies, coalition negotiations, and grassroots rallies to solidify political gains. From presidential prep work in Argentina and France to coalition leverage in Spain and Sweden, conservative parties are aggressively positioning themselves for upcoming regional and national elections.",
       "convergence": 4,
       "countries": [
         {
-          "name": "🇸🇪 Sverigedemokraterna",
-          "note": "Governing coalition parties publicly designate SD as their primary partner for future parliamentary cooperation."
+          "name": "🇦🇷 La Libertad Avanza",
+          "note": "Karina Milei and party leadership are organizing regional slates and legislative dinners to lock in support for Javier Milei's 2027 re-election campaign."
         },
         {
           "name": "🇪🇸 Vox",
-          "note": "Vox and Partido Popular negotiate power-sharing agreements and legislative control following recent regional votes."
-        },
-        {
-          "name": "🇳🇴 Fremskrittspartiet",
-          "note": "Frp surges to lead positions in multiple regional and municipal opinion polls ahead of local elections."
+          "note": "Vox and the People's Party are negotiating state government terms and securing positions on the Congress bureau following parliamentary election victories."
         },
         {
           "name": "🇫🇷 Rassemblement National",
-          "note": "RN mobilizes thousands of supporters at popular banquets to maintain momentum toward the 2027 presidential race."
+          "note": "Marine Le Pen is maintaining poll leads for the 2027 presidential election while rallying thousands at regional Christmas banquets."
+        },
+        {
+          "name": "🇸🇪 Sverigedemokraterna",
+          "note": "Coalition partner Liberalerna explicitly identified the Sweden Democrats as their primary negotiation partner for future governance and budgets."
         },
         {
           "name": "🇧🇷 Bolsonarismo / Partido Liberal",
-          "note": "Key opposition figures engage in internal strategic disputes over party leadership and top ballot positioning for upcoming cycles."
+          "note": "Key Bolsonarista figures are projecting prominent deputies like Nikolas Ferreira for future presidential roles while certifying candidates across states."
         }
       ],
       "signals": [
-        "coalition bargaining",
-        "polling surges",
+        "coalition negotiations",
+        "re-election strategy",
         "grassroots mobilization",
-        "election preparation"
+        "party realignment"
       ],
-      "article_count": 48,
+      "article_count": 35,
       "refs": [
         {
-          "title": "Au banquet de Marine Le Pen : \"Les Français ont envie de renverser la table\"",
-          "source": "Rue89 Strasbourg",
-          "url": "https://www.rue89strasbourg.com/banquet-marine-le-pen-colmar-peuple-francais-renverser-table-414162",
-          "date": "2026-12-19T11:15:58+00:00",
+          "title": "The Inconspicuous Questions Behind The ‘Right’ Spanish Win",
+          "source": "www.thegazelle.org",
+          "url": "https://www.thegazelle.org/issue/289/the-inconspicuous-questions-behind-the-right-spanish-win",
+          "date": "2026-12-20T00:39:20+00:00",
+          "category": "spain"
+        },
+        {
+          "title": "Karina Milei convocó a legisladores libertarios a una cena en Villa Urquiza para proyectar el 2027",
+          "source": "Noticias de la Comuna 12",
+          "url": "https://lacomuna12.com.ar/karina-milei-convoco-a-legisladores-libertarios-a-una-cena-en-villa-urquiza-para-proyctar-el-2027",
+          "date": "2026-12-19T22:22:58+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "Présidentielle 2027 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe... Que disent les sondages à quatre mois du premier tour ?",
+          "source": "RTL",
+          "url": "https://www.rtl.fr/actu/politique/presidentielle-2027-le-pen-melenchon-lisnard-glucksmann-philippe-que-disent-les-sondages-a-quatre-mois-du-premier-tour-7900709169",
+          "date": "2026-12-19T17:04:27+00:00",
           "category": "france"
         },
         {
-          "title": "PP y Vox preparan una nueva etapa en el Congreso con una Mesa menos flexible",
-          "source": "Elplural.com",
-          "url": "https://www.elplural.com/politica/espana/pp-vox-preparan-nueva-etapa-congreso-mesa-menos-flexible_807743102",
-          "date": "2026-12-19T10:15:35+00:00",
-          "category": "spain"
+          "title": "Jair Renan é diplomado em SC e exibe foto de Flávio com faixa presidencial",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/jair-renan-e-diplomado-em-sc-e-exibe-foto-de-flavio-com-faixa-presidencial",
+          "date": "2026-12-19T15:31:00+00:00",
+          "category": "brazil"
         },
         {
           "title": "Mohamsson pekar ut SD – vill utveckla samarbetet",
@@ -214,172 +221,147 @@
           "url": "https://bulletin.nu/mohamsson-pekar-ut-sd-vill-utveckla-samarbetet",
           "date": "2026-12-19T07:34:34+00:00",
           "category": "sweden"
-        },
-        {
-          "title": "Caporezzo elege Jair e Eduardo Bolsonaro como principais líderes",
-          "source": "Estado de Minas",
-          "url": "https://www.em.com.br/politica/2026/12/7557138-caporezzo-elege-jair-e-eduardo-bolsonaro-como-principais-lideres.html",
-          "date": "2026-12-18T23:59:00+00:00",
-          "category": "brazil"
-        },
-        {
-          "title": "Frp bykser fram i Bodø – blågrønt fleirtal består trass Høgre-fall",
-          "source": "NRK",
-          "url": "https://www.nrk.no/artikkel/frp-bykser-fram-i-bodo-blagront-fleirtal-bestar-trass-hogre-fall-1536292",
-          "date": "2026-12-18T05:00:00+00:00",
-          "category": "norway"
         }
       ],
       "first_seen": "2026-11-04T07:02:23+00:00",
-      "last_seen": "2026-12-19T17:29:11+00:00"
+      "last_seen": "2026-12-20T05:46:26+00:00"
     },
     {
       "id": "media-deconstruction-and-attacks-on-public-broadcasting",
       "title": "Media Deconstruction and Attacks on Public Broadcasting",
-      "blurb": "Populist and right-wing parties are escalating attacks on established public broadcasters and legacy news organizations. Leaders champion alternative online streaming channels and pledge structural defunding or amnesties to dismantle public media dominance.",
+      "blurb": "Right-wing politicians in several countries are actively attacking mainstream journalism, questioning public broadcast funding, and alleging systemic media bias. Leaders in the UK, Norway, Poland, and Argentina are leveraging media critique to rally supporters against established news institutions.",
       "convergence": 4,
       "countries": [
         {
           "name": "🇬🇧 Reform UK",
-          "note": "Nigel Farage pledges to abolish the BBC licence fee and grant amnesties for non-payment convictions."
+          "note": "Reform UK accused the BBC of bias toward left-wing interview guests and demanded the quashing of TV licence fee convictions."
         },
         {
           "name": "🇳🇴 Fremskrittspartiet",
-          "note": "Frp demands detailed cost accounting and budget scrutiny regarding state broadcaster NRK's digital operations."
-        },
-        {
-          "name": "🇭🇺 Fidesz / Tisza",
-          "note": "New Tisza administration moves swiftly to replace executive leadership across public media institutions."
-        },
-        {
-          "name": "🇦🇷 La Libertad Avanza",
-          "note": "Milei criticizes legacy news outlets while relying on live alternative streaming channels for high-profile presidential interviews."
+          "note": "The Progress Party introduced budget proposals to dismantle state broadcaster NRK and criticized taxpayer funding for its online portal."
         },
         {
           "name": "🇵🇱 Prawo i Sprawiedliwość",
-          "note": "Nawrocki uses independent web shows to dismiss mainstream investigative reporting as politically motivated."
+          "note": "President Karol Nawrocki publicly denounced investigative news outlets Onet and TVN24 over reporting on his family's foundation."
+        },
+        {
+          "name": "🇦🇷 La Libertad Avanza",
+          "note": "President Milei criticized independent academic poverty observers while adjusting government media communication strategies."
         }
       ],
       "signals": [
-        "public broadcast defunding",
-        "alternative media strategy",
-        "attacks on legacy journalism",
-        "state media restructuring"
+        "attacks on public broadcasters",
+        "media bias claims",
+        "funding cut proposals",
+        "deconstruction of news outlets"
       ],
-      "article_count": 22,
+      "article_count": 14,
       "refs": [
         {
-          "title": "„To niegodne pracy dziennikarskiej”. Karol Nawrocki odpowiada na doniesienia Onetu",
-          "source": "Tysol.pl",
-          "url": "https://tysol.pl/wiadomosci/to-niegodne-pracy-dziennikarskiej-karol-nawrocki-odpowiada-na-doniesienia-onetu,233324",
-          "date": "2026-12-19T11:01:08+00:00",
-          "category": "poland"
+          "title": "Reform claims Kuenssberg's BBC show favours Left-wing guests",
+          "source": "Daily Mail",
+          "url": "https://www.dailymail.com/news/article-16382957/Laura-Kuenssbergs-BBC-political-nearly-twice-likely-invite-Left-leaning-guests-Reform-UK-claims.html",
+          "date": "2026-12-20T01:05:00+00:00",
+          "category": "uk"
         },
         {
-          "title": "Javier Milei y Pedro Rosemblat, cara a cara: qué día, a qué hora y dónde será la entrevista",
-          "source": "Argentar Noticias",
-          "url": "https://argentarnoticias.com.ar/javier-milei-y-pedro-rosemblat-cara-a-cara-que-dia-a-que-hora-y-donde-sera-la-entrevista/",
-          "date": "2026-12-18T21:41:41+00:00",
+          "title": "Intelectuales, periodistas y economistas respaldaron a Agustín Salvia tras las críticas de Milei",
+          "source": "Perfil",
+          "url": "https://www.perfil.com/sociedad/intelectuales-periodistas-y-economistas-respaldaron-a-agustin-salvia-tras-las-criticas-de-milei-aIU6A3P2ujlE",
+          "date": "2026-12-19T20:34:52+00:00",
           "category": "argentina"
         },
         {
-          "title": "Tisza-kormány: hétfőtől új vezetése lesz a közmédiának, megpecsételődött az autópálya-koncesszió sorsa",
-          "source": "Portfolio.hu",
-          "url": "https://www.portfolio.hu/gazdasag/20261218/tisza-kormany-hetfotol-uj-vezetese-lesz-a-kozmedianak-megpecsetelodott-az-autopalya-koncesszio-sorsa-884466",
-          "date": "2026-12-18T21:01:00+00:00",
-          "category": "hungary"
-        },
-        {
-          "title": "Frp krever svar på hva NRKs nettavis koster",
-          "source": "Journalisten",
-          "url": "https://www.journalisten.no/notice/692548",
-          "date": "2026-12-18T11:06:26+00:00",
+          "title": "(+) Frps politikk er alvorlig for norsk journalistikk",
+          "source": "Dagen",
+          "url": "https://www.dagen.no/meninger/frps-politikk-er-alvorlig-for-norsk-journalistikk/1705777",
+          "date": "2026-12-19T14:00:00+00:00",
           "category": "norway"
         },
         {
-          "title": "Nigel Farage's Reform UK claims it will overturn the criminal convictions of nearly 3m people sentenced over the BBC TV licence fee.\n\nReform said they would pardon the 2.73million people who have been taken to court for non-payment since 2000 if they win the next election.\n\nMr Farage said: \"Reform UK is the only party that will abolish the licence fee so this injustice never happens again. Nobody should be criminalised for standing up to the BBC.\"\n\nUnder Andy Burnham's new plans to extend the licence fee to every household, up to six million more homes will pay the reduced £150 fee.\n\nThe BBC will be empowered to use bailiffs and court orders to go after the extra money.",
-          "source": "Facebook",
-          "url": "https://www.facebook.com/ManchesterEveningNews/photos/nigel-farages-reform-uk-claims-it-will-overturn-the-criminal-convictions-of-near/1700586412103717/",
-          "date": "2026-12-18T07:09:39+00:00",
-          "category": "uk"
+          "title": "Nawrocki rozniósł redakcję za aferę o fundację żony. \"Niegodne pracy dziennikarskiej\"",
+          "source": "naTemat.pl",
+          "url": "https://natemat.pl/679903,nawrocki-rozniosl-redakcje-za-afere-o-fundacje-zony-niegodne-pracy-dziennikarskiej",
+          "date": "2026-12-19T13:46:01+00:00",
+          "category": "poland"
         }
       ],
       "first_seen": "2026-12-16T21:28:25+00:00",
-      "last_seen": "2026-12-19T17:29:11+00:00"
+      "last_seen": "2026-12-20T05:46:26+00:00"
     },
     {
       "id": "transnational-conservative-alliances-and-bilateral-right-wing-diplomacy",
       "title": "Transnational Conservative Alliances and Bilateral Right-Wing Diplomacy",
-      "blurb": "Right-wing movements are strengthening transnational networks through bilateral diplomatic meetings, international conservative gatherings, and joint foreign policy stances that challenge multilateral consensus. Leaders explicitly align economic visions and security priorities across borders.",
+      "blurb": "Right-wing governments and opposition leaders are strengthening international partnerships through high-level summits, debt negotiations, and defense alignment. Leaders in the US, Poland, Argentina, Italy, and Hungary are prioritizing bilateral connections with aligned right-wing movements abroad.",
       "convergence": 4,
       "countries": [
         {
           "name": "🇺🇸 MAGA / Trump",
-          "note": "Trump administration hosts Latin American and European right-wing leaders in Florida for bilateral alignment talks."
-        },
-        {
-          "name": "🇦🇷 La Libertad Avanza",
-          "note": "Milei secures key financial backing and strategic support during meetings with US Treasury officials and Trump allies."
-        },
-        {
-          "name": "🇮🇹 Fratelli d'Italia / Lega",
-          "note": "Meloni hosts European right-wing leaders in Rome while Salvini challenges broader EU policy consensus on Ukraine."
-        },
-        {
-          "name": "🇩🇪 Alternative für Deutschland",
-          "note": "AfD representatives travel to Moscow for diplomatic talks while demanding an immediate end to European aid to Ukraine."
+          "note": "Donald Trump hosted Polish President Karol Nawrocki in Miami following the G20 summit and advanced military packages for overseas allies."
         },
         {
           "name": "🇵🇱 Prawo i Sprawiedliwość",
-          "note": "Polish right-wing leadership leverages high-level US meetings to lobby for expanded bilateral military commitments."
+          "note": "President Karol Nawrocki met with Donald Trump to position Poland in global economic forums, while Jarosław Kaczyński called for structural EU reform."
+        },
+        {
+          "name": "🇦🇷 La Libertad Avanza",
+          "note": "Javier Milei's administration is negotiating debt repurchase strategies directly with U.S. officials to stabilize Argentina's financial outlook."
+        },
+        {
+          "name": "🇮🇹 Fratelli d'Italia / Lega",
+          "note": "Lega leader Matteo Salvini conditioned further military aid to Ukraine while conservative factions debated European parliamentary alignment."
+        },
+        {
+          "name": "🇭🇺 Fidesz / Tisza",
+          "note": "Hungarian political leaders traveled to Kosovo and Sarajevo to directly inspect military peacekeeping detachments."
         }
       ],
       "signals": [
-        "bilateral right-wing summits",
-        "transnational solidarity",
-        "diplomatic realignment",
-        "foreign policy divergence"
+        "bilateral meetings",
+        "transnational summitry",
+        "foreign policy coordination",
+        "diplomatic posturing"
       ],
-      "article_count": 24,
+      "article_count": 16,
       "refs": [
         {
-          "title": "Javier Milei en una burbuja: qué fantástica esta fiesta",
-          "source": "Letra P",
-          "url": "https://www.letrap.com.ar/letrae/economia-finanzas/javier-milei-una-burbuja-que-fantastica-esta-fiesta-n5429147/amp",
-          "date": "2026-12-19T11:00:00+00:00",
+          "title": "Milei busca bajar el riesgo país con ayuda de Estados Unidos, pero el mercado podría alterar sus planes",
+          "source": "Canal26",
+          "url": "https://www.canal26.com/economia/2026/12/19/milei-busca-bajar-el-riesgo-pais-con-ayuda-de-estados-unidos-pero-el-mercado-podria-alterar-sus-planes/",
+          "date": "2026-12-19T23:31:23+00:00",
           "category": "argentina"
         },
         {
-          "title": "\"Nie pojechał po bandzie\". Nawrocki chwalony po G20, ale co z bazą USA w Polsce?",
+          "title": "Co Trump podarował Nawrockiemu? Zdjęcia z Miami ujawniły szczegół",
           "source": "Polskie Radio 24",
-          "url": "https://polskieradio24.pl/polityka/nie-pojechal-po-bandzie-nawrocki-chwalony-po-g20-ale-co-z-baza-usa-w-polsce",
-          "date": "2026-12-19T05:48:35+00:00",
+          "url": "https://polskieradio24.pl/polska/trump-spotkal-sie-z-nawrockim-uwage-zwrocil-szczegol-na-zdjeciach-z-bialego-domu",
+          "date": "2026-12-19T21:40:43+00:00",
           "category": "poland"
         },
         {
-          "title": "Aiuti a Kiev, Salvini fa show. E Tajani infila un’altra gaffe",
-          "source": "Il Fatto Quotidiano",
-          "url": "https://www.ilfattoquotidiano.it/in-edicola/articoli/2026/12/19/aiuti-a-kiev-salvini-fa-show-e-tajani-infila-unaltra-gaffe/8607397/",
-          "date": "2026-12-18T23:01:00+00:00",
+          "title": "Salvini promette a Kiev un decreto senza nemmeno una munizione",
+          "source": "Stylo24",
+          "url": "https://www.stylo24.it/salvini-stop-armi-ucraina-ingresso-ue/",
+          "date": "2026-12-19T16:39:46+00:00",
           "category": "italy"
         },
         {
-          "title": "German far-right lawmaker meets former Russian president Medvedev",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/world/articles/german-far-lawmaker-meets-former-141844542.html",
-          "date": "2026-12-18T14:18:44+00:00",
-          "category": "general"
+          "title": "Hungarian Prime Minister Peter Magyar is coming to Kosovo on Sunday to visit Hungarian soldiers",
+          "source": "KoSSev",
+          "url": "https://kossev.info/en/madjarski-premijer-peter-madjar-u-nedelju-na-kosovu/",
+          "date": "2026-12-19T15:00:49+00:00",
+          "category": "hungary"
         },
         {
-          "title": "Europe’s far-right movements are gaining power. Can they work together?",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together",
-          "date": "2026-12-18T05:06:41+00:00",
-          "category": "italy"
+          "title": "Wyjść z europatii. Kaczyński chce zmienić zasady w UE i jest na to szansa",
+          "source": "wPolityce.pl",
+          "url": "https://wpolityce.pl/publicystyka/kaczynski-chce-zmienic-zasady-w-ue-i-jest-na-to-szansa,427065",
+          "date": "2026-12-19T13:57:57+00:00",
+          "category": "poland"
         }
       ],
       "first_seen": "2026-11-24T22:50:07+00:00",
-      "last_seen": "2026-12-19T17:29:11+00:00"
+      "last_seen": "2026-12-20T05:46:26+00:00"
     }
   ]
 }
