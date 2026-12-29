@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:46:38+00:00",
+  "updated_at": "2026-12-29T20:35:05+00:00",
   "lookback_hours": 48,
   "model": "Gemini 3.6 Flash",
   "status": "ok",
@@ -7,228 +7,254 @@
     {
       "id": "geopolitical-alignment-and-divergent-reactions-to-u-s-action-in-cuba",
       "title": "Geopolitical Alignment and Divergent Reactions to U.S. Action in Cuba",
-      "blurb": "Following U.S. airstrikes against naval and military targets in Havana, right-wing factions globally reacted with either enthusiastic support or diplomatic caution. MAGA allies in Argentina, Spain, and Poland praised the intervention as a blow against communism, whereas conservative leaders in Italy and Germany urged restraint or warned against alienating Washington.",
+      "blurb": "President Trump's military strikes on Havana triggered a sharp geopolitical divide across the global right. While leaders in Argentina, Poland, and Spain's Vox endorsed the strikes as a decisive blow against a dictatorial regime, European allies such as France's Rassemblement National and Italy's ruling coalition urged restraint and adherence to international law.",
       "convergence": 5,
       "countries": [
         {
           "name": "🇺🇸 MAGA / Trump",
-          "note": "Trump justified strikes on Havana as eliminating a drone and missile threat while warning Cuba against retaliation."
+          "note": "Framed military strikes in Havana as a necessary action to eliminate drone and missile threats to the homeland."
         },
         {
-          "name": "🇦🇷 La Libertad Avanza",
-          "note": "Javier Milei explicitly backed U.S. military strikes, framing support for Cuban liberation as a moral obligation and strategic alignment."
+          "name": "🇦R La Libertad Avanza",
+          "note": "President Javier Milei traveled to Florida to personally back Donald Trump's military action and security agenda."
         },
         {
           "name": "🇪🇸 Vox",
-          "note": "Santiago Abascal enthusiastically backed the U.S. strikes, creating a foreign policy split with mainstream conservative PP leader Alberto Núñez Feijóo."
+          "note": "Santiago Abascal strongly backed the U.S. operation, sparking friction with coalition partner PP and European far-right peers."
         },
         {
-          "name": "🇵🇱 Prawo i Sprawiedliwość",
-          "note": "Jarosław Kaczyński defended Donald Trump's operation, declaring the elimination of the oppressive communist regime fully justified."
+          "name": "🇫🇷 Rassemblement National",
+          "note": "Marine Le Pen condemned the U.S. airstrikes on Cuba as an unlawful act of aggression violating international law."
         },
         {
           "name": "🇮🇹 Fratelli d'Italia / Lega",
-          "note": "Prime Minister Giorgia Meloni and Foreign Minister Antonio Tajani urged restraint to avoid escalation while prioritizing Italian citizen safety."
+          "note": "Giorgia Meloni and Antonio Tajani maintained diplomatic distance, emphasizing international law and regional de-escalation."
+        },
+        {
+          "name": "🇵🇱 Prawo i Sprawiedliwość",
+          "note": "Jarosław Kaczyński and PiS MPs defended the U.S. attack as a justified removal of an oppressive communist regime."
+        },
+        {
+          "name": "🇧🇷 Bolsonarismo / Partido Liberal",
+          "note": "Senator Flávio Bolsonaro welcomed the strikes as hope for freedom in Cuba, contrasting with President Lula's condemnation."
         },
         {
           "name": "🇩🇪 Alternative für Deutschland",
-          "note": "Foreign policy spokesman Maximilian Krah cautioned party colleagues against criticizing Trump's action despite wider German political skepticism."
+          "note": "Party foreign policy figures navigated internal debate between aligning with Trump and asserting German diplomatic interests."
         }
       ],
       "signals": [
-        "geopolitical alignment",
-        "reaction to US military action",
-        "divergent conservative stances",
-        "regime change endorsement"
+        "transnational realignment",
+        "divergent foreign policy",
+        "regime change rhetoric",
+        "coalition friction"
       ],
-      "article_count": 28,
+      "article_count": 58,
       "refs": [
+        {
+          "title": "Javier Milei llegó a los Estados Unidos para respaldar a Trump en medio de la ofensiva contra Cuba",
+          "source": "Diario de Cuyo",
+          "url": "https://www.diariodecuyo.com.ar/mundo/javier-milei-llego-los-estados-unidos-respaldar-trump-medio-la-ofensiva-contra-cuba-n6592336",
+          "date": "2026-12-29T16:24:45+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "European Far-Right Divided: Le Pen Condemns U.S. Strike, Spain's Vox Expresses Support",
+          "source": "news.sbs.co.kr",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915364",
+          "date": "2026-12-29T16:14:12+00:00",
+          "category": "france"
+        },
+        {
+          "title": "Vox's blind following of Trump over the attack on Cuba pits Abascal against his ultra allies in Europe: Le Pen and Meloni distance themselves",
+          "source": "El Constitucional",
+          "url": "https://www.elconstitucional.es/en/international/vox-following-of-trump-over-the-attack-on-cuba-pits-abascal-against-his-ultra-allies-in-europe-pen-and-meloni-distance-themselves_13003_102.html",
+          "date": "2026-12-29T12:09:06+00:00",
+          "category": "france"
+        },
+        {
+          "title": "Jarosław Kaczyński o ataku USA na Kubę. Likwidacja reżimu uzasadniona",
+          "source": "Radio ESKA",
+          "url": "https://www.eska.pl/news/polityka/jaroslaw-kaczynski-o-ataku-usa-na-kube-likwidacja-rezimu-uzasadniona-aa-7pkj-94bK-TK5n.html",
+          "date": "2026-12-29T08:30:00+00:00",
+          "category": "poland"
+        },
+        {
+          "title": "Meloni distances herself even further from Trump on Cuba. Fears over new operations in Iran. Tajani reports to the Senate",
+          "source": "Il Foglio",
+          "url": "https://www.ilfoglio.it/en/politics/2026/12/29/news/meloni-su-cuba-si-smarca-ancor-di-piu-da-trump-timori-per-nuove-operazioni-in-iran-tajani-riferisce-in-senato--417825",
+          "date": "2026-12-29T05:00:00+00:00",
+          "category": "italy"
+        },
         {
           "title": "President Trump Takes Action to Eliminate Cuba’s Drone & Missile Threat to the American Homeland",
           "source": "The White House (.gov)",
           "url": "https://www.whitehouse.gov/videos/president-trump-takes-action-to-eliminate-cubas-drone-missile-threat-to-the-american-homeland/",
           "date": "2026-12-29T00:48:01+00:00",
           "category": "usa"
-        },
-        {
-          "title": "Estados Unidos, Cuba y el reordenamiento geopolítico de Milei: los intereses argentinos en juego",
-          "source": "Diario Río Negro",
-          "url": "https://www.rionegro.com.ar/politica/estados-unidos-cuba-y-el-reordenamiento-geopolitico-de-milei-los-intereses-argentinos-en-juego-4851393/",
-          "date": "2026-12-29T01:32:16+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "\"Likwidacja reżimu jest uzasadniona\". Jarosław Kaczyński broni ataku na Kubę",
-          "source": "PolsatNews.pl",
-          "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/kaczynski-broni-decyzji-trumpa-likwidacja-rezimu-jest-uzasadniona/",
-          "date": "2026-12-28T17:39:00+00:00",
-          "category": "poland"
-        },
-        {
-          "title": "The US attack on Cuba has created the first point of disagreement between Feijóo and Abascal regarding the foreign policy of the future government",
-          "source": "thediplomatinspain.com",
-          "url": "https://thediplomatinspain.com/en/2026/12/28/el-ataque-de-estados-unidos-a-cuba-abre-la-primera-discrepancia-entre-feijoo-y-abascal-sobre-la-politica-exterior-del-futuro-gobierno/",
-          "date": "2026-12-28T16:47:58+00:00",
-          "category": "spain"
-        },
-        {
-          "title": "Attacco a Cuba, la politica italiana si divide",
-          "source": "RaiNews",
-          "url": "https://www.rainews.it/video/2026/12/attacco-a-cuba-la-politica-italiana-si-divide-massi-reazioni-32f83937-1e16-450d-b086-31d1b523c570.html",
-          "date": "2026-12-29T00:24:00+00:00",
-          "category": "italy"
-        },
-        {
-          "title": "AfD zu Kuba-Angriffen: Krah warnt vor Ärger mit Trump",
-          "source": "BILD",
-          "url": "https://www.bild.de/politik/inland/afd-zu-kuba-angriffen-krah-warnt-vor-aerger-mit-trump-6b3295f6d4ca574e749cc9ad",
-          "date": "2026-12-28T18:09:52+00:00",
-          "category": "germany"
         }
       ],
       "first_seen": "2026-12-28T23:04:19+00:00",
-      "last_seen": "2026-12-29T07:46:38+00:00"
+      "last_seen": "2026-12-29T20:35:05+00:00"
     },
     {
       "id": "far-right-momentum-and-electoral-contestation-ahead-of-major-votes",
       "title": "Far-Right Momentum and Electoral Contestation Ahead of Major Votes",
-      "blurb": "Far-right and national-conservative parties across Europe are leveraging strong election results and favorable polling to shape government formation and long-term strategy. From PP-Vox investiture negotiations in Spain to Marine Le Pen leading French presidential polling for 2027, right-wing movements are consolidating influence across legislative and executive spheres.",
+      "blurb": "Right-wing and far-right parties across Europe are leveraging strong polling momentum and tactical voter mobilization ahead of key upcoming state and national elections. From the AfD closing in on the CDU in North Rhine-Westphalia to Marine Le Pen leading French presidential polls and Vox negotiating power in Spain, populist parties are reshaping governance prospects.",
       "convergence": 5,
       "countries": [
         {
+          "name": "🇩🇪 Alternative für Deutschland",
+          "note": "Polls in North Rhine-Westphalia show the AfD rising to 23%, narrowing the CDU's lead to just five points ahead of the state vote."
+        },
+        {
           "name": "🇪🇸 Vox",
-          "note": "Demands key policy concessions and cabinet positions in negotiations with the People's Party following general election gains."
+          "note": "King Felipe VI nominated PP leader Feijóo to form a government, leaving Vox in a key position to demand cabinet participation."
         },
         {
           "name": "🇫🇷 Rassemblement National",
-          "note": "Marine Le Pen leads early polling for the 2027 presidential election while Jordan Bardella builds grass-roots momentum."
-        },
-        {
-          "name": "🇩🇪 Alternative für Deutschland",
-          "note": "Following state election success in Saxony-Anhalt, the party faces intense mainstream pushback while steering local policy."
+          "note": "Marine Le Pen dominates 2027 presidential polls, actively campaigning in rural strongholds while opponents debate tactical voting strategies."
         },
         {
           "name": "🇮🇹 Fratelli d'Italia / Lega",
-          "note": "Coalition partners balance government responsibilities with long-term positioning for upcoming municipal and European contests."
+          "note": "The governing coalition agreed to extend Ukraine aid while delaying new weapons deliveries until after the upcoming general elections."
         },
         {
           "name": "🇭🇺 Fidesz / Tisza",
-          "note": "Fidesz debates parliamentary strategy following its loss of a dominant position to the Tisza party in recent elections."
+          "note": "Political dynamics recalibrate following election milestones as opposition Tisza challenges Fidesz's legislative dominance."
         },
         {
           "name": "🇬🇧 Reform UK",
-          "note": "Tracks new seat projections and prepares strategy for competitive Westminster constituencies ahead of future votes."
+          "note": "Party leadership prepares for upcoming local and national contests following key council wins and organizational shifts."
         }
       ],
       "signals": [
-        "investiture negotiations",
-        "polling momentum",
-        "2027 election positioning",
-        "parliamentary strategy"
+        "electoral momentum",
+        "coalition bargaining",
+        "tactical voting",
+        "polling surges"
       ],
-      "article_count": 35,
+      "article_count": 48,
       "refs": [
         {
-          "title": "Vox Faces the Test of Power: What Does the Future Hold for Relations Between Spain and Morocco?",
-          "source": "Atalayar",
-          "url": "https://www.atalayar.com/en/politics/vox-faces-the-test-of-power-what-does-the-future-hold-for-relations-between-spain-and-morocco/20261228193001231621.html",
-          "date": "2026-12-28T19:05:31+00:00",
-          "category": "spain"
-        },
-        {
-          "title": "Marine Le Pen en tête des sondages pour l’élection présidentielle française",
-          "source": "سانا",
-          "url": "https://sana.sy/fr/international/2351055/",
-          "date": "2026-12-27T14:59:21+00:00",
-          "category": "france"
-        },
-        {
-          "title": "Germany’s far-right AfD gains power: Could Berlin’s support for Ukraine be at risk?",
-          "source": "Апостроф",
-          "url": "https://apostrophe.ua/en/articles/germany-far-right-afd-rise-what-it-means-for-ukraine.html",
-          "date": "2026-12-28T17:30:00+00:00",
+          "title": "NRW-Umfrage: AfD rückt Wüsts CDU immer näher",
+          "source": "BILD",
+          "url": "https://www.bild.de/politik/inland/nrw-umfrage-afd-rueckt-wuests-cdu-immer-naeher-6b33e1b02e7f6136c9ba8375",
+          "date": "2026-12-29T17:47:54+00:00",
           "category": "germany"
         },
         {
-          "title": "Meloni presidente della Repubblica nel 2029 (dopo Mattarella) se vince le elezioni. E il premier? Per Palazzo Chigi un \"gigante\": il nome",
-          "source": "Il Giornale d'Italia",
-          "url": "https://www.ilgiornaleditalia.it/news/politica/847389/meloni-presidente-della-repubblica-nel-2029-dopo-mattarella-se-vince-le-elezioni-e-il-premier-per-palazzo-chigi-un-gigante-il-nome.html",
-          "date": "2026-12-28T23:56:46+00:00",
+          "title": "Feijóo quiere acortar plazos a Vox y Abascal no desvela su estrategia",
+          "source": "La Crónica de Salamanca",
+          "url": "https://lacronicadesalamanca.com/704245-feijoo-quiere-acortar-plazos-vox-abascal-no-desvela-su-estrategia/",
+          "date": "2026-12-29T16:50:24+00:00",
+          "category": "spain"
+        },
+        {
+          "title": "La France n'a jamais été aussi proche d'être gouvernée par le Rassemblement National: est-ce que le peuple français arrivera à faire barrage en 2027",
+          "source": "Moustique",
+          "url": "https://www.moustique.be/notre-epoque/nos-explications/2026/12/29/la-france-na-jamais-ete-aussi-proche-detre-gouvernee-par-le-rassemblement-national-est-ce-que-le-peuple-francais-arrivera-a-faire-barrage-en-2027-P46MXUX5WZBGRD6QDJCBGI3ISY/",
+          "date": "2026-12-29T16:00:00+00:00",
+          "category": "france"
+        },
+        {
+          "title": "Italian government will not send new weapons to Ukraine until end of 2027",
+          "source": "Українська правда",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069935/",
+          "date": "2026-12-29T15:08:00+00:00",
           "category": "italy"
         },
         {
-          "title": "Fidesz debates whether to stay in Parliament, says party’s parliamentary leader",
-          "source": "Daily News Hungary",
-          "url": "https://dailynewshungary.com/fidesz-whether-stay-parliament-says-leader/",
-          "date": "2026-12-28T11:14:00+00:00",
+          "title": "Hero of 2026: Péter Magyar",
+          "source": "Mother Jones",
+          "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-peter-magyar-hungary-orban/",
+          "date": "2026-12-29T12:36:18+00:00",
           "category": "hungary"
         },
         {
-          "title": "Labour in reach of winning majority at general election, new poll suggests",
-          "source": "Newswav",
-          "url": "https://newswav.com/article/labour-in-reach-of-winning-majority-at-general-election-new-poll-suggests-A2612_tYJBjs",
-          "date": "2026-12-27T12:08:12+00:00",
+          "title": "New town council elections and beach chaos were talk of the town in May",
+          "source": "Bournemouth Echo",
+          "url": "https://www.bournemouthecho.co.uk/news/26831535.bcp-town-council-elections-fights-beach-led-echos-may-coverage/",
+          "date": "2026-12-29T08:00:00+00:00",
           "category": "uk"
         }
       ],
       "first_seen": "2026-11-04T07:02:23+00:00",
-      "last_seen": "2026-12-29T07:46:38+00:00"
+      "last_seen": "2026-12-29T20:35:05+00:00"
     },
     {
       "id": "internal-factional-disputes-and-coalition-friction",
       "title": "Internal Factional Disputes and Coalition Friction",
-      "blurb": "Right-wing movements are experiencing severe internal governance challenges, family rivalries, and coalition strain as they approach executive authority. In Brazil and Argentina, internal disputes threaten movement cohesion, while European conservative coalitions face ideological fractures over key legislative votes and local coalition agreements.",
+      "blurb": "Right-wing movements in several countries face severe internal friction, personal rivalries, and coalition disputes that threaten political cohesion. From bitter public clashes within Bolsonaro's inner circle in Brazil to high-stakes power struggles in Argentina, Spain, and France, internal divisions are spilling into public view.",
       "convergence": 4,
       "countries": [
         {
           "name": "🇧🇷 Bolsonarismo / Partido Liberal",
-          "note": "Public spats between Silas Malafaia, Carlos Bolsonaro, and Jair Renan Bolsonaro expose deepening family and factional fractures."
+          "note": "Pastor Silas Malafaia and Jair Bolsonaro's sons engaged in public feuds over house arrest visits and family political authority."
         },
         {
-          "name": "🇦🇷 La Libertad Avanza",
-          "note": "Vice President Victoria Villarruel publicly questioned Javier Milei's economic leadership, while provincial figures break over candidate selection."
+          "name": "🇦R La Libertad Avanza",
+          "note": "Vice President Victoria Villarruel publicly questioned Milei's leadership, while Karina Milei's intervention forced candidate withdrawals in Chubut."
         },
         {
           "name": "🇪🇸 Vox",
-          "note": "Tensions rise with the PP over local budget amendments in Sevilla and conditions for backing Feijóo's national investiture."
+          "note": "Clashing with PP on foreign policy regarding Cuba and local budgets, Vox created friction during ongoing coalition negotiations."
+        },
+        {
+          "name": "🇫🇷 Rassemblement National",
+          "note": "Marion Maréchal positioned herself for Le Pen's presidential campaign despite reported opposition from RN leader Jordan Bardella."
         },
         {
           "name": "🇩🇪 Alternative für Deutschland",
-          "note": "Internal power struggles lead to court challenges over candidate exclusions in North Rhine-Westphalia."
+          "note": "Party leader Alice Weidel suffered an internal setback after a tribunal restored the rights of an excluded Bundestag member."
         },
         {
-          "name": "🇮🇹 Fratelli d'Italia / Lega",
-          "note": "Matteo Salvini pushes for restrictions on future Ukraine military aid in compromise with Giorgia Meloni ahead of upcoming elections."
+          "name": "🇬🇧 Reform UK",
+          "note": "Local council administrations experienced turbulence following councillor expulsions, defections, and complaints over party handling."
         }
       ],
       "signals": [
+        "internal infighting",
         "coalition tension",
-        "family infighting",
-        "investiture conditions",
-        "policy disagreements"
+        "candidate withdrawal",
+        "leadership rivalry"
       ],
-      "article_count": 22,
+      "article_count": 36,
       "refs": [
         {
-          "title": "Malafaia critica Moraes após veto a visita a Bolsonaro e cita Lula",
-          "source": "Vero Notícias",
-          "url": "https://veronoticias.com/politica/malafaia-critica-moraes-apos-veto-a-visita-a-bolsonaro-e-cita-lula/",
-          "date": "2026-12-29T01:40:00+00:00",
+          "title": "Malafaia rebate filhos de Bolsonaro após visita negada por Moraes",
+          "source": "Imirante.com",
+          "url": "https://imirante.com/noticias/brasil/2026/12/29/ipolitica-malafaia-rebate-filhos-bolsonaro-apos-veto-moraes",
+          "date": "2026-12-29T17:45:33+00:00",
           "category": "brazil"
         },
         {
-          "title": "La vicepresidenta Victoria Villarruel cuestionó a Javier Milei y analizó su futuro político",
-          "source": "Radio Cafayate",
-          "url": "http://www.radiocafayate.com/?p=79236",
-          "date": "2026-12-29T01:36:56+00:00",
-          "category": "argentina"
+          "title": "PP y Vox chocan en política exterior mientras negocian el pacto de gobierno",
+          "source": "Qué.es",
+          "url": "https://www.que.es/2026/12/29/pp-vox-politica-exterior-pacto-gobierno/",
+          "date": "2026-12-29T09:18:50+00:00",
+          "category": "spain"
         },
         {
-          "title": "Vox enfría su apoyo al PP en Sevilla tras rechazar Sanz la mayoría de sus enmiendas al presupuesto de 2027",
-          "source": "elDiario.es",
-          "url": "https://www.eldiario.es/sevilla/vox-enfria-apoyo-pp-sevilla-rechazar-sanz-mayoria-enmiendas-presupuesto_1_13761874.html",
-          "date": "2026-12-28T16:37:55+00:00",
-          "category": "spain"
+          "title": "How a year of scandal and splits left Reform UK fighting to steady Leicestershire County Council",
+          "source": "Ashby Nub News",
+          "url": "https://ashby.nub.news/news/local-news/how-a-year-of-scandal-and-splits-left-reform-uk-fighting-to-steady-leicestershire-county-council-319139",
+          "date": "2026-12-29T09:05:20+00:00",
+          "category": "uk"
+        },
+        {
+          "title": "Présidentielle 2027 : comment Marion Maréchal se prépare à jouer un rôle de premier plan dans la campagne de Marine Le Pen, alors que Jordan Bardella s'y oppose",
+          "source": "ladepeche.fr",
+          "url": "https://www.ladepeche.fr/2026/12/29/campagne-de-marine-le-pen-comment-marion-marechal-se-prepare-a-jouer-un-role-de-premier-plan-alors-que-jordan-bardella-sy-oppose-13722917.php",
+          "date": "2026-12-29T05:31:00+00:00",
+          "category": "france"
+        },
+        {
+          "title": "Escándalo libertario en Chubut: denuncian un acuerdo entre Karina Milei y Nacho Torres",
+          "source": "Diario Nuevo Día",
+          "url": "https://www.eldiarionuevodia.com.ar/regionales/escandalo-libertario-en-chubut-denuncian-un-acuerdo-entre-karina-milei-y-nacho-torres-6768/",
+          "date": "2026-12-29T01:05:43+00:00",
+          "category": "argentina"
         },
         {
           "title": "Ausschlussverfahren: Niederlage für Weidel im Machtkampf der NRW-AfD",
@@ -236,59 +262,73 @@
           "url": "https://www.welt.de/politik/deutschland/plus6b328bd6c4219ced89dc8244/ausschlussverfahren-niederlage-fuer-weidel-im-machtkampf-der-nrw-afd.html",
           "date": "2026-12-28T17:13:59+00:00",
           "category": "germany"
-        },
-        {
-          "title": "Oggi il decreto Ucraina, l’intesa FdI-Lega avvicina le elezioni",
-          "source": "Quotidiano Nazionale",
-          "url": "https://www.quotidiano.net/politica/decreto-ucraina-intesa-fdi-lega-avvicina-le-elezioni-jw70ew6x",
-          "date": "2026-12-29T01:00:00+00:00",
-          "category": "italy"
         }
       ],
       "first_seen": "2026-12-24T06:50:48+00:00",
-      "last_seen": "2026-12-29T07:46:38+00:00"
+      "last_seen": "2026-12-29T20:35:05+00:00"
     },
     {
       "id": "national-priority-rhetoric-and-hardline-migration-demands",
       "title": "National Priority Rhetoric and Hardline Migration Demands",
-      "blurb": "Populist and far-right parties across Europe continue to champion 'national priority' economic policies and aggressive border control measures. Rhetoric emphasizing strict deportations, preference for native citizens in social services, and tough law-and-order enforcement forms a central pillar of cross-national messaging.",
+      "blurb": "Right-wing parties in Northern and Western Europe are intensifying demands for strict immigration controls, national priority measures, and enhanced public security. Political leaders are framing migration restriction as essential to protecting national identity, welfare systems, and citizen safety.",
       "convergence": 4,
       "countries": [
         {
-          "name": "🇪🇸 Vox",
-          "note": "Promotes 'national priority' principles in economic and social policies across regional government agreements."
-        },
-        {
-          "name": "🇬🇧 Reform UK",
-          "note": "Pledges absolute detention and deportation of illegal arrivals and advocates visa bans on specific foreign nationals."
-        },
-        {
-          "name": "🇩🇪 Alternative für Deutschland",
-          "note": "Pushes proposals to reduce reliance on foreign healthcare workers in Saxony-Anhalt and restrict religious gatherings."
+          "name": "🇸🇪 Sverigedemokraterna",
+          "note": "Migration Minister Dousa highlighted policy alignment with SD, committing to keep asylum immigration low and implement stricter knowledge tests."
         },
         {
           "name": "🇳🇴 Fremskrittspartiet",
-          "note": "Highlights urban security concerns and strict immigration enforcement to capture voter support."
+          "note": "FrP leader Sylvi Listhaug gained momentum by criticizing immigration policies, pushing for refugee housing bans and stricter border controls."
         },
         {
-          "name": "🇸🇪 Sverigedemokraterna",
-          "note": "Demands tougher criminal justice policies and strict enforcement to remove dangerous offenders from public spaces."
+          "name": "🇬🇧 Reform UK",
+          "note": "Party representatives pledged total deportation of illegal immigrants and challenged government management of asylum accommodation facilities."
+        },
+        {
+          "name": "🇪🇸 Vox",
+          "note": "Spokespersons championed national priority in social benefits and requested emergency parliamentary security debates following urban crime incidents."
+        },
+        {
+          "name": "🇩🇪 Alternative für Deutschland",
+          "note": "Local factions submitted hiring freeze proposals to cut administration costs while criticizing state integration spending."
         }
       ],
       "signals": [
-        "national priority policies",
-        "deportation demands",
-        "visa restrictions",
-        "border control rhetoric"
+        "anti-immigration platform",
+        "national priority",
+        "welfare protectionism",
+        "law and order rhetoric"
       ],
-      "article_count": 16,
+      "article_count": 22,
       "refs": [
         {
-          "title": "Prioridad nacional de Vox: qué dice la ley y qué se aplica",
-          "source": "GNDiario",
-          "url": "https://gndiario.com/prioridad-nacional-vox-pp-comunidades-autonomas",
-          "date": "2026-12-28T17:00:00+00:00",
+          "title": "Vox pide un debate monográfico de seguridad en el Parlament tras la muerte violenta de Capilla",
+          "source": "La Razón",
+          "url": "https://www.larazon.es/cataluna/vox-pide-debate-monografico-seguridad-parlament-muerte-violenta-capilla_202612296b33e447187d0d4959c36c1b.html",
+          "date": "2026-12-29T16:48:07+00:00",
           "category": "spain"
+        },
+        {
+          "title": "Krev stopp og kontroll",
+          "source": "Møre",
+          "url": "https://mre.no/fullstendig-overkoyring-av-demokratiet/19.31131",
+          "date": "2026-12-29T15:00:00+00:00",
+          "category": "norway"
+        },
+        {
+          "title": "Frp-leder Sylvi Listhaug, Norsk politikk | I 2027 kan hun bli statsminister",
+          "source": "Nordnorsk debatt",
+          "url": "https://www.nordnorskdebatt.no/i-2027-kan-hun-bli-statsminister/o/80-124-21780",
+          "date": "2026-12-29T12:14:06+00:00",
+          "category": "norway"
+        },
+        {
+          "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
+          "source": "DI",
+          "url": "https://www.di.se/nyheter/dousa-lovar-lag-invandring-vi-star-nara-sd/",
+          "date": "2026-12-29T08:34:20+00:00",
+          "category": "sweden"
         },
         {
           "title": "‘Every single person who comes to our country illegally will be identified, detained and deported’ - Zia Yusuf",
@@ -298,74 +338,67 @@
           "category": "uk"
         },
         {
-          "title": "353.000 Pflegekräfte ohne deutschen Pass: Die Zahlen zeigen das Problem hinter Siegmunds Vorstoß",
-          "source": "Frankfurter Rundschau",
-          "url": "https://www.fr.de/wirtschaft/auslaendische-pflegekraefte-afd-siegmund-pflegenotstand-deutschland-zr-94655190.html",
-          "date": "2026-12-27T12:03:43+00:00",
-          "category": "germany"
-        },
-        {
-          "title": "Velles bekymringer er reelle, uavhengig av om man stemmer Frp eller ikke",
-          "source": "Utrop",
-          "url": "https://www.utrop.no/plenum/ytringer/398628/",
-          "date": "2026-12-28T06:49:45+00:00",
-          "category": "norway"
-        },
-        {
-          "title": "Jimmie Åkesson (SD): ”Farliga människor ska inte vara lösa på gatorna”",
-          "source": "TV4 Nyheterna",
-          "url": "https://www.tv4.se/klipp/va/126d471b7f5865848aa3/jimmie-akesson-sd-farliga-manniskor-ska-inte-vara-losa-pa-gatorna",
-          "date": "2026-12-28T11:59:17+00:00",
-          "category": "sweden"
+          "title": "Prioridad nacional de Vox: qué dice la ley y qué se aplica",
+          "source": "GNDiario",
+          "url": "https://gndiario.com/prioridad-nacional-vox-pp-comunidades-autonomas",
+          "date": "2026-12-28T17:00:00+00:00",
+          "category": "spain"
         }
       ],
       "first_seen": "2026-10-28T06:23:48+00:00",
-      "last_seen": "2026-12-29T07:46:38+00:00"
+      "last_seen": "2026-12-29T20:35:05+00:00"
     },
     {
       "id": "judicial-crackdowns-and-surveillance-targeting-the-right",
       "title": "Judicial Crackdowns and Surveillance Targeting the Right",
-      "blurb": "Right-wing political figures and parties frame judicial oversight, legal prosecutions, and state intelligence monitoring as politically motivated crackdowns. Across several nations, conservative leaders argue that court rulings, visitation bans, and parliamentary ban motions aim to neutralize opposition movements ahead of upcoming elections.",
+      "blurb": "Right-wing figures and parties across multiple nations accuse judicial authorities and state institutions of political overreach, illegal surveillance, and targeted suppression. These complaints frame legal restrictions and state bans as anti-democratic efforts to neutralize conservative opposition.",
       "convergence": 3,
       "countries": [
         {
           "name": "🇩🇪 Alternative für Deutschland",
-          "note": "Responds to cross-party motions in the Bundestag seeking to initiate a formal party ban and expanded intelligence surveillance."
+          "note": "Green Party leaders announced Bundestag motions to initiate a formal AfD ban, as legal experts published comprehensive reports on the party."
         },
         {
           "name": "🇧🇷 Bolsonarismo / Partido Liberal",
-          "note": "Silas Malafaia and bolsonaristas condemn STF Minister Alexandre de Moraes for blocking prison visits to Jair Bolsonaro."
+          "note": "Evangelical allies denounced Supreme Court Minister Alexandre de Moraes as a 'dictator' for barring visits to house-arrested Jair Bolsonaro."
+        },
+        {
+          "name": "🇮🇹 Fratelli d'Italia / Lega",
+          "note": "Investigative testimony revealed claims that Deputy Prime Minister Matteo Salvini placed political journalists under illegal surveillance."
         },
         {
           "name": "🇵🇱 Prawo i Sprawiedliwość",
-          "note": "President Karol Nawrocki signs legislation restricting state tax agencies from accessing private bank accounts while PiS attacks EU rule-of-law reports."
-        },
-        {
-          "name": "🇫🇷 Rassemblement National",
-          "note": "Marine Le Pen weighs legal strategies regarding embezzlement conviction appeals to safeguard her eligibility for the 2027 presidential race."
+          "note": "President Karol Nawrocki enacted legislation curbing state tax authorities' unmonitored surveillance of private citizen bank accounts."
         }
       ],
       "signals": [
-        "party ban efforts",
-        "judicial restrictions",
-        "legal eligibility challenges",
-        "surveillance opposition"
+        "judicial overreach",
+        "state surveillance",
+        "party ban motion",
+        "political persecution framing"
       ],
       "article_count": 14,
       "refs": [
         {
-          "title": "Die Grünen treiben die Prüfung eines AfD-Verbots voran. Das könnte einen Keil in die deutsche Regierung treiben",
-          "source": "NZZ",
-          "url": "https://www.nzz.ch/deutschland/politik/die-gruenen-treiben-die-pruefung-eines-afd-verbots-voran-das-koennte-einen-keil-in-die-deutsche-regierung-treiben-ld.10102626",
-          "date": "2026-12-28T16:00:00+00:00",
-          "category": "germany"
+          "title": "Ranucci’s account: “The bomb ruined me. Lavitola told me that Salvini was spying on me.”",
+          "source": "Il Foglio",
+          "url": "https://www.ilfoglio.it/en/current-affairs/2026/12/29/news/la-versione-di-ranucci-la-bomba-mi-ha-rovinato-lavitola-mi-ha-detto-che-salvini-mi-spiava--417913",
+          "date": "2026-12-29T17:18:00+00:00",
+          "category": "italy"
         },
         {
-          "title": "Malafaia critica Moraes após veto a visita a Bolsonaro e cita Lula",
-          "source": "Vero Notícias",
-          "url": "https://veronoticias.com/politica/malafaia-critica-moraes-apos-veto-a-visita-a-bolsonaro-e-cita-lula/",
-          "date": "2026-12-29T01:40:00+00:00",
+          "title": "Malafaia chama Moraes de \"ditador da toga\" após ministro recusar sua visita a Bolsonaro",
+          "source": "www.correiodamanha.com.br",
+          "url": "https://www.correiodamanha.com.br/politica/2026/12/346705-malafaia-chama-moraes-de-ditador-da-toga-apos-ministro-recusar-sua-visita-a-bolsonaro.html",
+          "date": "2026-12-29T15:08:00+00:00",
           "category": "brazil"
+        },
+        {
+          "title": "AfD-Verbot – Grüne wollen Prüfauftrag im Bundestag einbringen - nd-aktuell.de",
+          "source": "",
+          "url": "https://www.nd-aktuell.de/artikel/1204850.afd-verbot-gruene-wollen-pruefauftrag-im-bundestag-einbringen.html",
+          "date": "2026-12-29T15:06:36+00:00",
+          "category": "germany"
         },
         {
           "title": "Skarbówka nie będzie już mogła swobodnie sprawdzać naszych kont. Prezydent Karol Nawrocki już podpisał",
@@ -375,15 +408,15 @@
           "category": "poland"
         },
         {
-          "title": "Marine Le Pen May Drop Criminal Appeal to Preserve Presidential Bid",
-          "source": "Law Commentary",
-          "url": "https://www.lawcommentary.com/articles/marine-le-pen-criminal-appeal-2027-french-presidential-election",
-          "date": "2026-12-28T12:26:00+00:00",
-          "category": "france"
+          "title": "Die Grünen treiben die Prüfung eines AfD-Verbots voran. Das könnte einen Keil in die deutsche Regierung treiben",
+          "source": "NZZ",
+          "url": "https://www.nzz.ch/deutschland/politik/die-gruenen-treiben-die-pruefung-eines-afd-verbots-voran-das-koennte-einen-keil-in-die-deutsche-regierung-treiben-ld.10102626",
+          "date": "2026-12-28T16:00:00+00:00",
+          "category": "germany"
         }
       ],
       "first_seen": "2026-12-09T12:04:27+00:00",
-      "last_seen": "2026-12-29T07:46:38+00:00"
+      "last_seen": "2026-12-29T20:35:05+00:00"
     }
   ]
 }
