@@ -1,45 +1,53 @@
 {
-  "updated_at": "2027-01-01T09:09:32+00:00",
+  "updated_at": "2027-01-01T20:33:59+00:00",
   "lookback_hours": 48,
-  "model": "Gemini 3.5 Flash-Lite",
+  "model": "Gemini 3.6 Flash",
   "status": "ok",
   "actors": [
     {
       "id": "donald-trump",
       "name": "Donald Trump",
       "role": "President of the United States",
-      "blurb": "Donald Trump has dominated international news by ordering military strikes against Cuba, escalating regional trade wars with tariffs on Canada, and hosting far-right Latin American leaders like Javier Milei in Florida. Domestically, his administration has faced ongoing legal battles and congressional scrutiny over D.C. projects and immigration policies.",
+      "blurb": "President Trump dominated news coverage by escalating international trade disputes, raising tariffs on Canadian vehicles and auto parts to 35 percent. He also directed aggressive foreign policy moves against Cuba and Iran while hosting conservative regional leaders at his Mar-a-Lago estate.",
       "prominence": 5,
       "signals": [
+        "trade tariffs",
         "international posturing",
-        "trade war escalation",
-        "policy announcement"
+        "military action",
+        "executive orders"
       ],
       "categories": [
         "MAGA / Trump",
-        "Transnational Networks"
+        "US Politics"
       ],
-      "article_count": 45,
+      "article_count": 42,
       "refs": [
         {
-          "title": "US envoy Sergio Gor parties with Marco Rubio at Trump’s New Year’s Eve bash in Florida: ‘The Greatest Secretary of State’ | Hindustan Times",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/trending/us/us-envoy-sergio-gor-parties-with-marco-rubio-at-trump-s-new-year-s-eve-bash-in-florida-the-greatest-secretary-of-state-101798791871963-amp.html",
-          "date": "2027-01-01T08:35:09+00:00",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/world-nation/story/2027-01-01/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
+          "date": "2027-01-01T16:30:58+00:00",
           "category": "usa"
         },
         {
-          "title": "Donald Trump Goons Make Twisted Power Grab in Bid to Despoil D.C.",
+          "title": "Donald Trump Airs Unhinged Petty Grievance at New Year Party",
           "source": "The Daily Beast",
-          "url": "https://www.thedailybeast.com/donald-trump-goons-make-twisted-power-grab-in-bid-to-despoil-dc",
-          "date": "2027-01-01T08:21:38+00:00",
+          "url": "https://www.thedailybeast.com/donald-trump-airs-unhinged-petty-grievance-at-new-year-party",
+          "date": "2027-01-01T16:06:17+00:00",
           "category": "usa"
         },
         {
-          "title": "Trump Denies Knowledge of Reported Explosions in Iran, Says No Imminent Strikes Planned",
-          "source": "The Media Line",
-          "url": "https://themedialine.org/headlines/trump-denies-knowledge-of-reported-explosions-in-iran-says-no-imminent-strikes-planned/",
-          "date": "2027-01-01T07:31:45+00:00",
+          "title": "Cuba strikes may play well for Marco Rubio — in South Florida",
+          "source": "Tampa Bay Times",
+          "url": "https://www.tampabay.com/news/florida-politics/elections/2027/01/01/marco-rubio-cuba-strikes-presidential-politics/",
+          "date": "2027-01-01T14:47:56+00:00",
+          "category": "usa"
+        },
+        {
+          "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+          "source": "PBS",
+          "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+          "date": "2027-01-01T14:23:29+00:00",
           "category": "usa"
         },
         {
@@ -48,53 +56,105 @@
           "url": "https://www.thedailybeast.com/donald-trump-orders-revenge-on-world-leader-who-called-him-unhinged",
           "date": "2027-01-01T04:17:00+00:00",
           "category": "usa"
-        },
-        {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cxr556j571y1o",
-          "date": "2027-01-01T04:10:27+00:00",
-          "category": "usa"
         }
       ],
       "first_seen": "2026-12-24T06:48:54+00:00",
-      "last_seen": "2027-01-01T09:09:32+00:00"
+      "last_seen": "2027-01-01T20:33:59+00:00"
+    },
+    {
+      "id": "nigel-farage",
+      "name": "Nigel Farage",
+      "role": "Leader of Reform UK",
+      "blurb": "Nigel Farage captured major headlines after marrying long-term partner Laure Ferrari in a secret New Year's Eve ceremony in Essex. Concurrently, he launched Reform UK's 2027 battle plan, proposing to abolish the BBC licence fee and sell Channel 4.",
+      "prominence": 5,
+      "signals": [
+        "secret wedding",
+        "media policy proposals",
+        "election campaign",
+        "populist platform"
+      ],
+      "categories": [
+        "Reform UK",
+        "UK Politics"
+      ],
+      "article_count": 20,
+      "refs": [
+        {
+          "title": "Nigel Farage marries long-term girlfriend in New Year’s Eve ceremony",
+          "source": "The Times",
+          "url": "https://www.thetimes.com/uk/politics/article/nigel-farage-wedding-new-years-eve-laure-ferrari-ls7psbx2r",
+          "date": "2027-01-01T16:30:31+00:00",
+          "category": "uk"
+        },
+        {
+          "title": "Nigel Farage marries long-term partner Laure Ferrari in surprise ceremony on New Year’s Eve",
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/uk/politics/nigel-farage-wedding-laure-ferrari-new-years-eve-b3111116.html",
+          "date": "2027-01-01T16:29:00+00:00",
+          "category": "uk"
+        },
+        {
+          "title": "'Nigel Farage just admitted horrifying truth – Broken Britain is heading for Third World'",
+          "source": "Daily Express",
+          "url": "https://www.express.co.uk/news/uk/2278345/nigel-farage-andy-burnham-general-election-new-years-day-reform-uk",
+          "date": "2027-01-01T14:00:00+00:00",
+          "category": "uk"
+        },
+        {
+          "title": "Nigel Farage lays out Reform's 2027 battle plan and issues stark New Year warning: 'Broken Britain is heading towards third-world status!'",
+          "source": "GB News",
+          "url": "https://www.gbnews.com/politics/nigel-farage-reform-uk-new-year-message",
+          "date": "2027-01-01T00:07:22+00:00",
+          "category": "uk"
+        },
+        {
+          "title": "Nigel Farage wants to scrap BBC licence fee and has an idea to make it happen",
+          "source": "JOE.co.uk",
+          "url": "https://www.joe.co.uk/news/nigel-farage-bbc-licence-fee-petition-566780",
+          "date": "2026-12-31T09:26:43+00:00",
+          "category": "uk"
+        }
+      ],
+      "first_seen": "2027-01-01T20:33:59+00:00",
+      "last_seen": "2027-01-01T20:33:59+00:00"
     },
     {
       "id": "javier-milei",
       "name": "Javier Milei",
       "role": "President of Argentina",
-      "blurb": "Javier Milei has drawn intense coverage for aligning closely with Donald Trump during the Shield of the Americas Summit in Florida, where he defended U.S. actions against Cuba and celebrated regional conservative ties. Back home, his administration continues to manage severe environmental crises like El Niño floods while grappling with political friction from Vice President Victoria Villarruel.",
-      "prominence": 5,
+      "blurb": "President Milei outlined his administration's 2027 re-election blueprint during a New Year streaming broadcast, pledging fiscal balance without electoral stimulus spending. He also attended the Shield of the Americas summit in Florida with Donald Trump amid a growing rift with Vice President Victoria Villarruel.",
+      "prominence": 4,
       "signals": [
-        "international posturing",
-        "coalition negotiations",
-        "scandal fallout"
+        "re-election strategy",
+        "international summit",
+        "economic reform",
+        "internal coalition rift"
       ],
       "categories": [
-        "La Libertad Avanza"
+        "La Libertad Avanza",
+        "Argentine Politics"
       ],
-      "article_count": 25,
+      "article_count": 23,
       "refs": [
+        {
+          "title": "Nuevas reformas, reelección sin “plan platita” y recuperación salarial: las primeras definiciones de Milei en el año electoral",
+          "source": "TN",
+          "url": "https://tn.com.ar/politica/2027/01/01/nuevas-reformas-reeleccion-sin-plan-platita-y-recuperacion-salarial-las-primeras-definiciones-de-milei-en-el-ano-electoral/",
+          "date": "2027-01-01T16:27:38+00:00",
+          "category": "argentina"
+        },
+        {
+          "title": "Javier Milei habló en streaming: elogió a Rosenblat y confió en ganar",
+          "source": "» Cholila Online",
+          "url": "https://cholilaonline.ar/2027/01/javier-milei-hablo-en-streaming-elogio-a-rosenblat-y-confio-en-ganar.html",
+          "date": "2027-01-01T16:23:44+00:00",
+          "category": "argentina"
+        },
         {
           "title": "Villarruel volvió a diferenciarse de Milei en su saludo a través de X; Bullrich y Kicillof también marcaron sus posturas.",
           "source": "Perfil",
           "url": "https://www.perfil.com/politica/villarruel-volvio-a-marcar-distancia-de-milei-en-x-bullrich-y-kicillof-saludaron-tambien.-apqvk4A0motR",
           "date": "2027-01-01T05:41:03+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "Milei Enters Election Year at 43% Approval After Steep Losses Among Women and Bullrich Voters",
-          "source": "Latin Times",
-          "url": "https://www.latintimes.com/milei-approval-falls-poliarquia-poll-603751",
-          "date": "2026-12-31T15:38:12+00:00",
-          "category": "argentina"
-        },
-        {
-          "title": "La Libertad Avanza prepara un plan electoral para evitar divisiones provinciales y fortalecer la reelección de Milei",
-          "source": "PINAMAR 24",
-          "url": "https://pinamar24.com.ar/nota/3112202602255011/la-libertad-avanza-prepara-un-plan-electoral-para-evitar-divisiones-provinciales-y-fortalecer-la-reelecci-n-de-milei",
-          "date": "2026-12-31T08:32:41+00:00",
           "category": "argentina"
         },
         {
@@ -113,24 +173,47 @@
         }
       ],
       "first_seen": "2026-11-12T07:47:36+00:00",
-      "last_seen": "2027-01-01T09:09:32+00:00"
+      "last_seen": "2027-01-01T20:33:59+00:00"
     },
     {
       "id": "jair-bolsonaro",
       "name": "Jair Bolsonaro",
       "role": "Former President of Brazil",
-      "blurb": "Jair Bolsonaro remains a central figure in Brazilian politics after Supreme Court Justice Alexandre de Moraes officially denied his defense request for a sentence reduction under the Dosimetry Law. This ruling has triggered intense debate and intensified calls for a broad political amnesty among his conservative allies in Congress.",
+      "blurb": "Supreme Court Justice Alexandre de Moraes officially denied former President Bolsonaro's request to reduce his 27-year prison sentence, leading his defense to pursue a criminal review strategy. Meanwhile, congressional allies escalated calls for a broad political amnesty.",
       "prominence": 4,
       "signals": [
         "judicial proceedings",
-        "scandal fallout",
-        "leadership challenge"
+        "sentence rejection",
+        "amnesty campaign",
+        "house arrest"
       ],
       "categories": [
-        "Bolsonarismo / Partido Liberal"
+        "Bolsonarismo",
+        "Brazilian Politics"
       ],
-      "article_count": 22,
+      "article_count": 28,
       "refs": [
+        {
+          "title": "De Nikolas a Sóstenes, bolsonaristas retomam pauta por anistia após dosimetria não beneficiar Bolsonaro",
+          "source": "Revista Fórum",
+          "url": "https://revistaforum.com.br/politica/nikolas-sostenes-anistia-bolsonaro/",
+          "date": "2027-01-01T16:05:32+00:00",
+          "category": "brazil"
+        },
+        {
+          "title": "A manobra de Kassio para tentar reverter condenação de Bolsonaro no STF",
+          "source": "Diário do Centro do Mundo",
+          "url": "https://www.diariodocentrodomundo.com.br/a-manobra-de-kassio-para-tentar-reverter-condenacao-de-bolsonaro-no-stf/",
+          "date": "2027-01-01T15:42:00+00:00",
+          "category": "brazil"
+        },
+        {
+          "title": "Em prisão domiciliar, Bolsonaro recebe autorização de Moraes para passar réveillon com irmãos de Michelle",
+          "source": "Jornal Opção",
+          "url": "https://entorno.jornalopcao.com.br/ultimas-noticias/em-prisao-domiciliar-bolsonaro-recebe-autorizacao-de-moraes-para-passar-reveillon-com-irmaos-de-michelle-36787/",
+          "date": "2027-01-01T13:58:00+00:00",
+          "category": "brazil"
+        },
         {
           "title": "Moraes mantém condenação de Bolsonaro e rejeita redução de pena pela Lei da Dosimetria",
           "source": "Jornal Hora Extra",
@@ -139,108 +222,48 @@
           "category": "brazil"
         },
         {
-          "title": "Lei da Dosimetria: por que Bolsonaro ficou fora do desconto",
-          "source": "TV Sim Brasil",
-          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2027/01/01/lei-dosimetria-bolsonaro-ficou-fora-desconto",
-          "date": "2027-01-01T03:43:00+00:00",
-          "category": "brazil"
-        },
-        {
-          "title": "Silas Malafaia reage fortemente após Moraes negar redução de pena a Bolsonaro;, VEJA VÍDEO",
-          "source": "Terra Brasil Notícias",
-          "url": "https://terrabrasilnoticias.com/2026/12/silas-malafaia-reage-fortemente-apos-moraes-negar-reducao-de-pena-a-bolsonaro-veja-video/",
-          "date": "2026-12-31T23:38:06+00:00",
-          "category": "brazil"
-        },
-        {
-          "title": "A estratégia de Nunes Marques no STF para analisar os pedidos de revisão da condenação de Bolsonaro",
-          "source": "VEJA",
-          "url": "https://veja.abril.com.br/politica/a-estrategia-de-nunes-marques-no-stf-para-analisar-os-pedidos-de-revisao-da-condenacao-de-bolsonaro/",
-          "date": "2026-12-31T21:11:00+00:00",
-          "category": "brazil"
-        },
-        {
-          "title": "Brazil’s Moraes denies Bolsonaro sentence cut: 27 years stand",
-          "source": "Il Politico Web",
-          "url": "https://www.ilpoliticoweb.it/en/bolsonaro-sentence-reduction-denied-moraes-dosimetry-law/",
-          "date": "2026-12-31T05:55:05+00:00",
+          "title": "Flávio pede votos para Marinho para Presidência do Senado após Moraes manter pena de Bolsonaro",
+          "source": "Estadão",
+          "url": "https://www.estadao.com.br/politica/flavio-bolsonaro-pede-voto-aberto-marinho-senado-defende-impeachment-moraes-nprp/",
+          "date": "2026-12-31T01:43:37+00:00",
           "category": "brazil"
         }
       ],
       "first_seen": "2026-12-31T20:17:56+00:00",
-      "last_seen": "2027-01-01T09:09:32+00:00"
-    },
-    {
-      "id": "marine-le-pen",
-      "name": "Marine Le Pen",
-      "role": "Leader of Rassemblement National",
-      "blurb": "Marine Le Pen is actively shaping the 2027 French presidential election discourse as she continues efforts to secure campaign financing from reluctant banks. Simultaneously, she has unveiled populist policy proposals such as abolishing upcoming insurance taxes and maintaining strong polling leads ahead of upcoming electoral tests.",
-      "prominence": 4,
-      "signals": [
-        "election campaign",
-        "policy announcement",
-        "leadership challenge"
-      ],
-      "categories": [
-        "Rassemblement National"
-      ],
-      "article_count": 19,
-      "refs": [
-        {
-          "title": "Présidentielle 2027 : Marine Le Pen peine à obtenir un emprunt bancaire pour financer sa campagne",
-          "source": "Orange Actualités",
-          "url": "https://actu.orange.fr/politique/presidentielle-2027-marine-le-pen-peine-a-obtenir-un-emprunt-bancaire-pour-financer-sa-campagne-l-express-via-6medias-CNT000002uk9xj.html",
-          "date": "2027-01-01T08:10:01+00:00",
-          "category": "france"
-        },
-        {
-          "title": "Supervalåret 2027 – de avgör Europas framtid",
-          "source": "eposten",
-          "url": "https://www.eposten.se/nyheter/utrikes/eu/artikel/supervalaret-2027-de-avgor-europas-framtid/r1wv8q3l",
-          "date": "2027-01-01T06:09:00+00:00",
-          "category": "sweden"
-        },
-        {
-          "title": "« Pour que vive la France, vive 2027 » : pour ses vœux, Marine Le Pen convoque « l’espérance »",
-          "source": "Le Dauphiné Libéré",
-          "url": "https://www.ledauphine.com/politique/2026/12/31/pour-que-vive-la-france-vive-2027-pour-ses-voeux-marine-le-pen-convoque-l-esperance",
-          "date": "2026-12-31T18:06:33+00:00",
-          "category": "france"
-        },
-        {
-          "title": "Marine Le Pen n'a toujours pas obtenu de prêt bancaire pour financer sa campagne, malgré les démarches auprès de plusieurs dizaines de banques",
-          "source": "Gentside",
-          "url": "https://www.gentside.com/news/politique/art123183-marine-le-pen-na-toujours-pas-obtenu-de-pret-bancaire-pour-financer-sa-campagne-malgre-les.html",
-          "date": "2026-12-31T16:15:00+00:00",
-          "category": "france"
-        },
-        {
-          "title": "En 2027, Marine Le Pen condamnée à gagner",
-          "source": "Bamada.net",
-          "url": "https://bamada.net/en-2027-marine-le-pen-condamnee-a-gagner",
-          "date": "2026-12-30T12:55:18+00:00",
-          "category": "france"
-        }
-      ],
-      "first_seen": "2026-12-26T06:46:32+00:00",
-      "last_seen": "2027-01-01T09:09:32+00:00"
+      "last_seen": "2027-01-01T20:33:59+00:00"
     },
     {
       "id": "giorgia-meloni",
       "name": "Giorgia Meloni",
       "role": "Prime Minister of Italy",
-      "blurb": "Giorgia Meloni has maintained high visibility through her responses to President Sergio Mattarella's end-of-year address, emphasizing international peace and the rule of law. She also garnered significant attention by commemorating the victims of the Crans-Montana tragedy and navigating Italy's domestic political landscape.",
+      "blurb": "Prime Minister Meloni delivered supportive messages to families on the anniversary of the Crans-Montana tragedy and responded to President Mattarella's year-end address on international peace. She also defended her government's pension adjustments while navigating political outlooks for the upcoming legislative cycle.",
       "prominence": 4,
       "signals": [
-        "policy announcement",
-        "international posturing",
-        "routine coverage"
+        "commemorative address",
+        "year-end policy response",
+        "pension policy",
+        "coalition management"
       ],
       "categories": [
-        "Fratelli d'Italia / Lega"
+        "Fratelli d'Italia",
+        "Italian Politics"
       ],
       "article_count": 21,
       "refs": [
+        {
+          "title": "Giorgia Meloni e la prossima legislatura: perché lasciare ora Palazzo Chigi all'opposizione è un vero colpo di fortuna",
+          "source": "Il Giornale d'Italia",
+          "url": "https://www.ilgiornaleditalia.it/news/politica/848042/giorgia-meloni-e-la-prossima-legislatura-perche-lasciare-ora-palazzo-chigi-all-opposizione-e-un-vero-colpo-di-fortuna.html",
+          "date": "2027-01-01T16:33:27+00:00",
+          "category": "italy"
+        },
+        {
+          "title": "Perequazione pensioni 2027, Meloni: \"Nessun taglio, tutte aumenteranno\"",
+          "source": "Tecnica della Scuola",
+          "url": "https://www.tecnicadellascuola.it/perequazione-pensioni-2027-meloni-nessun-taglio-tutte-aumenteranno",
+          "date": "2027-01-01T15:25:18+00:00",
+          "category": "italy"
+        },
         {
           "title": "Meloni to Mattarella: ‘Let us work towards a world order based on peace and the rule of law.’ Schlein: ‘The speech serves as a guide for the new year’",
           "source": "Il Sole 24 ORE",
@@ -249,24 +272,10 @@
           "category": "italy"
         },
         {
-          "title": "Meloni a Mattarella: «Lavoriamo a ordine mondiale basato su pace e diritto». Schlein: «Il discorso è bussola per il nuovo anno»",
-          "source": "Il Sole 24 ORE",
-          "url": "https://www.ilsole24ore.com/art/meloni-mattarella-lavoriamo-ordine-mondiale-basato-pace-e-diritto-schlein-il-discorso-e-bussola-il-nuovo-anno-AJG2o71C",
-          "date": "2027-01-01T08:00:16+00:00",
-          "category": "italy"
-        },
-        {
           "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'Non siete soli'.",
           "source": "ANSA",
           "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
           "date": "2027-01-01T06:11:00+00:00",
-          "category": "italy"
-        },
-        {
-          "title": "Meloni and Macron Pay Tribute to the Victims of Crans-Montana, Valais",
-          "source": "blue News",
-          "url": "https://www.bluewin.ch/en/news/meloni-and-macron-pay-tribute-to-the-victims-of-crans-montana-valais-li.3736118",
-          "date": "2026-12-31T22:35:55+00:00",
           "category": "italy"
         },
         {
@@ -278,7 +287,7 @@
         }
       ],
       "first_seen": "2026-12-22T07:06:29+00:00",
-      "last_seen": "2027-01-01T09:09:32+00:00"
+      "last_seen": "2027-01-01T20:33:59+00:00"
     }
   ]
 }
